@@ -1,0 +1,15 @@
+{
+  "name": "lyfngo-automation-js",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "lint": "eslint . --ext .js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.36.0",
+    "eslint": "^8.0.0"
+  }
+}

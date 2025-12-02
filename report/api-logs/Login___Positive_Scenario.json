@@ -1,0 +1,2206 @@
+[
+  {
+    "type": "request",
+    "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyDkbsUb4xEf0-417uOwB286KPa0mILc6ok&v=weekly&libraries=places&loading=async&callback=initMap",
+    "method": "GET",
+    "payload": null,
+    "timestamp": 1764659613021
+  },
+  {
+    "type": "request",
+    "url": "https://freeipapi.com/api/json",
+    "method": "GET",
+    "payload": null,
+    "timestamp": 1764659613254
+  },
+  {
+    "type": "request",
+    "url": "https://freeipapi.com/api/json",
+    "method": "GET",
+    "payload": null,
+    "timestamp": 1764659613255
+  },
+  {
+    "type": "response",
+    "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyDkbsUb4xEf0-417uOwB286KPa0mILc6ok&v=weekly&libraries=places&loading=async&callback=initMap",
+    "method": "GET",
+    "status": 200,
+    "body": "\n\nwindow.google = window.google || {};\ngoogle.maps = google.maps || {};\n(function() {\n  var rules = {\n    createHTML: function(src) {\n      return src;\n    },\n    createScriptURL: function(src) {\n      return src;\n    }\n  };\n  var ttPolicy;\n  \n  try {\n   ttPolicy = window.trustedTypes.createPolicy('google-maps-api-loader', rules);\n  } catch(e) {\n    ttPolicy = rules;\n  }\n  \n  function getScript(src) {\n    var a, nonce = ((a = document.querySelector(\"script[nonce]\")) == null ? void 0 : a.nonce) || \"\";\n    var s = document.createElement('script');\n    \n    s.src = ttPolicy.createScriptURL(src);\n    s.nonce = nonce;\n    document.head.appendChild(s);\n  }\n  \n  var modules = google.maps.modules = {};\n  google.maps.__gjsload__ = function(name, text) {\n    modules[name] = text;\n  };\n  \n  google.maps.Load = function(apiLoad) {\n    delete google.maps.Load;\n    apiLoad([0.009999999776482582,[null,[[\"https://khms0.googleapis.com/kh?v=1003\\u0026hl=en-US\\u0026gl=US\\u0026\",\"https://khms1.googleapis.com/kh?v=1003\\u0026hl=en-US\\u0026gl=US\\u0026\"],null,null,null,1,\"1003\",[\"https://khms0.google.com/kh?v=1003\\u0026hl=en-US\\u0026gl=US\\u0026\",\"https://khms1.google.com/kh?v=1003\\u0026hl=en-US\\u0026gl=US\\u0026\"]],null,null,null,null,[[\"https://cbks0.googleapis.com/cbk?\",\"https://cbks1.googleapis.com/cbk?\"]],[[\"https://khms0.googleapis.com/kh?v=169\\u0026hl=en-US\\u0026gl=US\\u0026\",\"https://khms1.googleapis.com/kh?v=169\\u0026hl=en-US\\u0026gl=US\\u0026\"],null,null,null,null,\"169\",[\"https://khms0.google.com/kh?v=169\\u0026hl=en-US\\u0026gl=US\\u0026\",\"https://khms1.google.com/kh?v=169\\u0026hl=en-US\\u0026gl=US\\u0026\"]],null,null,null,null,null,null,null,[[\"https://streetviewpixels-pa.googleapis.com/v1/thumbnail?hl=en-US\\u0026gl=US\\u0026\",\"https://streetviewpixels-pa.googleapis.com/v1/thumbnail?hl=en-US\\u0026gl=US\\u0026\"]]],[\"en-US\",\"US\",null,0,null,null,\"https://maps.gstatic.com/mapfiles/\",null,\"https://maps.googleapis.com\",\"https://maps.googleapis.com\",null,\"https://maps.google.com\",null,\"https://maps.gstatic.com/maps-api-v3/api/images/\",\"https://www.google.com/maps\",null,\"https://www.google.com\",1,\"https://maps.googleapis.com/maps_api_js_slo/log?hasfast=true\",0,1],[\"https://maps.googleapis.com/maps-api-v3/api/js/63/1b\",\"3.63.1b\"],[3661812904],null,null,null,[112],null,null,\"initMap\",[\"places\"],null,1,\"https://khms.googleapis.com/mz?v=1003\\u0026\",\"AIzaSyDkbsUb4xEf0-417uOwB286KPa0mILc6ok\",\"https://earthbuilder.googleapis.com\",\"https://earthbuilder.googleapis.com\",null,\"https://mts.googleapis.com/maps/vt/icon\",[[\"https://maps.googleapis.com/maps/vt\"],[\"https://maps.googleapis.com/maps/vt\"],null,null,null,null,null,null,null,null,null,null,[\"https://www.google.com/maps/vt\"],\"/maps/vt\",760000000,760,760519583],2,500,[null,null,null,null,\"https://www.google.com/maps/preview/log204\",\"\",\"https://static.panoramio.com.storage.googleapis.com/photos/\",[\"https://geo0.ggpht.com/cbk\",\"https://geo1.ggpht.com/cbk\",\"https://geo2.ggpht.com/cbk\",\"https://geo3.ggpht.com/cbk\"],\"https://maps.googleapis.com/maps/api/js/GeoPhotoService.GetMetadata\",\"https://maps.googleapis.com/maps/api/js/GeoPhotoService.SingleImageSearch\",[\"https://lh3.ggpht.com/jsapi2/a/b/c/\",\"https://lh4.ggpht.com/jsapi2/a/b/c/\",\"https://lh5.ggpht.com/jsapi2/a/b/c/\",\"https://lh6.ggpht.com/jsapi2/a/b/c/\"],\"https://streetviewpixels-pa.googleapis.com/v1/tile\",[\"https://lh3.googleusercontent.com/\",\"https://lh4.googleusercontent.com/\",\"https://lh5.googleusercontent.com/\",\"https://lh6.googleusercontent.com/\"]],null,null,null,null,\"/maps/api/js/ApplicationService.GetEntityDetails\",0,null,null,null,null,null,[\"63.1b\"],1,0,[1],\"CgASgTQI+AUSfAgBEnhodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXBTYXRlbGxpdGUtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USfAgCEnhodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXBTYXRlbGxpdGUtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USfAgDEnhodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXBTYXRlbGxpdGUtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USdggEEnJodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLU5hdmlnYXRpb24tRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USfggFEnpodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLU5hdmlnYXRpb25Mb3dMaWdodC1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJ/CAYSe2h0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstTmF2aWdhdGlvblNhdGVsbGl0ZS1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJzCAcSb2h0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstUm9hZG1hcC1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJzCAgSb2h0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstUm9hZG1hcC1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJ9CAkSeWh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstUm9hZG1hcEFtYmlhY3RpdmUtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2UScwgKEm9odHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXAtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USfAgLEnhodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXBTYXRlbGxpdGUtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2UScwgMEm9odHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVRlcnJhaW4tRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USdggNEnJodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLU5hdmlnYXRpb24tRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USdggOEnJodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLU5hdmlnYXRpb24tRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USfQgPEnlodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXBBbWJpYWN0aXZlLUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEoMBCBASf2h0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstUm9hZG1hcEFtYmlhY3RpdmVMb3dCaXQtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USfggREnpodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLU5hdmlnYXRpb25Mb3dMaWdodC1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJ6CBISdmh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstVHJhbnNpdEZvY3VzZWQtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2UScwgTEm9odHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXAtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USeQgUEnVodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvdXRlT3ZlcnZpZXctRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2UScwgVEm9odHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXAtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USfQgWEnlodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLU5hdmlnYXRpb25BbWJpZW50LUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEoEBCBcSfWh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstTmF2aWdhdGlvbkFtYmllbnREYXJrLUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEoMBCBkSf2h0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstQmFzZW1hcEVkaXRpbmdTYXRlbGxpdGUtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2UScwgaEm9odHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXAtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USdwgbEnNodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXBEYXJrLUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEn0IHBJ5aHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20vbWFwcy9yZXMvQ29tcGFjdExlZ2VuZFNkay1Sb3V0ZU92ZXJ2aWV3RGFyay1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJ3CB0Sc2h0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstVGVycmFpbkRhcmstRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USfggeEnpodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVRyYW5zaXRGb2N1c2VkRGFyay1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJzCB8Sb2h0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstUm9hZG1hcC1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJ3CCASc2h0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstUm9hZG1hcERhcmstRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USdwghEnNodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLVJvYWRtYXBEYXJrLUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEoABCCUSfGh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstTmF2aWdhdGlvbkhpZ2hEZXRhaWwtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USiQEIJhKEAWh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstTmF2aWdhdGlvbkhpZ2hEZXRhaWxMb3dMaWdodC1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJyCCkSbmh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstVHJhdmVsLUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEnYIKhJyaHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20vbWFwcy9yZXMvQ29tcGFjdExlZ2VuZFNkay1UcmF2ZWxEYXJrLUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEn8IKxJ7aHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20vbWFwcy9yZXMvQ29tcGFjdExlZ2VuZFNkay1OYXZpZ2F0aW9uU2F0ZWxsaXRlLUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEn8ILBJ7aHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20vbWFwcy9yZXMvQ29tcGFjdExlZ2VuZFNkay1UZXJyYWluVmVjdG9yQ2xpZW50LUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEoMBCC0Sf2h0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstVGVycmFpblZlY3RvckNsaWVudERhcmstRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USfQguEnlodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLU5hdmlnYXRpb25BbWJpZW50LUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEoEBCC8SfWh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstTmF2aWdhdGlvbkFtYmllbnREYXJrLUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEn0IMBJ5aHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20vbWFwcy9yZXMvQ29tcGFjdExlZ2VuZFNkay1BaXJRdWFsaXR5SGVhdG1hcC1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRKBAQgxEn1odHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLUFpclF1YWxpdHlIZWF0bWFwRGFyay1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJ6CDISdmh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstTmF2aWdhdGlvbkVnbW0tRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USggEIMxJ+aHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20vbWFwcy9yZXMvQ29tcGFjdExlZ2VuZFNkay1OYXZpZ2F0aW9uRWdtbUxvd0xpZ2h0LUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEoMBCDQSf2h0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstTmF2aWdhdGlvbkVnbW1TYXRlbGxpdGUtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2USfAg1EnhodHRwczovL3d3dy5nc3RhdGljLmNvbS9tYXBzL3Jlcy9Db21wYWN0TGVnZW5kU2RrLU5hdmlnYXRpb25UdW5uZWwtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2UShQEINhKAAWh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstTmF2aWdhdGlvblR1bm5lbExvd0xpZ2h0LUZldGNoYWJsZVN0eWxlU2V0U2RrLTUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlEn0INxJ5aHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20vbWFwcy9yZXMvQ29tcGFjdExlZ2VuZFNkay1OYXZpZ2F0aW9uR2xhc3Nlcy1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJ5CDgSdWh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstSW1tZXJzaXZlVmlldy1GZXRjaGFibGVTdHlsZVNldFNkay01MTk5NTQ1MGU2MzdlZmFkZjdlMGZiMGNlNTkxMWEzZRJ9CDkSeWh0dHBzOi8vd3d3LmdzdGF0aWMuY29tL21hcHMvcmVzL0NvbXBhY3RMZWdlbmRTZGstTmF2aWdhdGlvbk1pbk1vZGUtRmV0Y2hhYmxlU3R5bGVTZXRTZGstNTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2UiIDUxOTk1NDUwZTYzN2VmYWRmN2UwZmIwY2U1OTExYTNlKAEycmh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vbWFwcy92dC9zeGZvcm1zP3Y9NTE5OTU0NTBlNjM3ZWZhZGY3ZTBmYjBjZTU5MTFhM2Umc3R5bGVyX3N1YnR5cGU9U1RZTEVSX0xFR0VORF9TVUJUWVBFX1NESzpgCi6AfIB4gHSAcIBsgGiAZIBggFyAWIBUgFCATIBIgESAQIA8gDiANIAwgCyAKIAkEgQIABAAEgQIARABEgQIAhACEg0IAxD///////////8BEg0IBBD+//////////8BQgNzZGs46Y60FjjriLgWOO7fuRY46pDzIg==\",null,1,0.009999999776482582,null,[[[6,\"1764596362\"]]],1,\"async\"], loadScriptTime);\n  };\n  var loadScriptTime = (new Date).getTime();\n  getScript(\"https://maps.googleapis.com/maps-api-v3/api/js/63/1b/places.js\");\n  getScript(\"https://maps.googleapis.com/maps-api-v3/api/js/63/1b/main.js\");\n})();\n",
+    "timestamp": 1764659613580
+  },
+  {
+    "type": "request",
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "method": "GET",
+    "payload": null,
+    "timestamp": 1764659614017
+  },
+  {
+    "type": "response",
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "method": "GET",
+    "status": 200,
+    "body": {},
+    "timestamp": 1764659614075
+  },
+  {
+    "type": "request",
+    "url": "https://flash.lyfngo.com/api/account/v1/saveActiveDevices/TNT/oqwcp4p8",
+    "method": "POST",
+    "payload": {
+      "data": "GJ2Vs4SJsLP4t1pytNgGWPTWpjWUoOiNXnqiRz0DbLnuldSnGfROcf7RCYjgUJ5I0jciRQFD6PEChdzmjQD2vo89RIc2x82r0cxETtCTmlbR8lf9+Txz8qSXGmXA9lQdxDs9ZCHJ87CDz2PnU0BShetWqzCd7ipfBHzfA4TGzQFGRHrsc5+8Cn+Wxbgbros3MaDMpMN8NQw8iMd8UCX6VVyWozGMEvo0bbyZejA6GpA56bkjj0aH/JRlMHrVQL8R0ZL8OeVCp8qBDdXyloHqXyUm/1iNtG86RJgISg47+jPSbitA8J+TclNftYJgOjzyQuo7Q789LV7jMr1H6A8FTZJKRhIWjdtZ5AUmhFPzh5HW1loqxl1o8Ezo3QA+86L9eIuiU+3OuE+RLJncva3aa/SkwI7hx2WXXtWmtxacrIyM0KU6WabzKZ8gVnDGn+uv"
+    },
+    "timestamp": 1764659615259
+  },
+  {
+    "type": "request",
+    "url": "https://flash.lyfngo.com/api/auth/getDynamicMenu/yh40l4gy/wbrdqgrk",
+    "method": "GET",
+    "payload": null,
+    "timestamp": 1764659615596
+  },
+  {
+    "type": "response",
+    "url": "https://flash.lyfngo.com/api/account/v1/saveActiveDevices/TNT/oqwcp4p8",
+    "method": "POST",
+    "status": 200,
+    "body": "QlUKd7HvabVI/Hb9HGavvRMTWfBmvY4IyPbbc3t1cMrr7aYDcBba5x5CyGTCs3G9quSn4Q6wZECgYSZDOXeHIoD7w7BMGs3VWJZsHJPX2Le6gTw9UJUPYmvpYBg3iJC0BLJ4pLGEdoiYz6RGOz13INlb6Nj8N2ZVP6T+3z3Q7aZ+gw+K6ph3zIwXILcCfjpTaipMecmkzalWoHFR+f063rb8924uw9GIsPFtBH6Cq6UNEvyHNBknkXCSCZAt9vR5pa8dfyk1V3B+Pslrlbbatl22aPvHZBTatJjhPMMxTK+BttNrpxENdWtnptd0NGMIPMphkVNWiGev1+026zt2R7PZfq+gdbR4H8XEU0ShnZZ0wd6g2kU+pmREGFs+UrbUXuRHYj4yUiVV65y4As7bZcSteuyCIYrLExy4apmNJaRItfzrGULzDe1JRGjRtoeBsOXIbayaqDSDE0HFz2cDLTGaN5inyFPJF503qBk1/WGGAuAL3HslktULMJ3JeS9Dj6F5NmmgdMNiT+PiMeeKlLCKdoDRqDzZf+5QTSSXHYUUdWa0vOE6CDY6G3vzxBWx",
+    "timestamp": 1764659615603
+  },
+  {
+    "type": "request",
+    "url": "https://flash.lyfngo.com/api/auth/getDynamicMenu/yh40l4gy/wbrdqgrk",
+    "method": "GET",
+    "payload": null,
+    "timestamp": 1764659616305
+  },
+  {
+    "type": "request",
+    "url": "https://flash.lyfngo.com/api/tenantMaster/getTentUserByRole/wbrdqgrk/all",
+    "method": "GET",
+    "payload": null,
+    "timestamp": 1764659616305
+  },
+  {
+    "type": "request",
+    "url": "https://flash.lyfngo.com/api/tenantMaster/getMedeAccessRole/wbrdqgrk",
+    "method": "GET",
+    "payload": null,
+    "timestamp": 1764659616305
+  },
+  {
+    "type": "request",
+    "url": "https://flash.lyfngo.com/api/tenant/saveUserLoginTime/yh40l4gy",
+    "method": "POST",
+    "payload": {},
+    "timestamp": 1764659616305
+  },
+  {
+    "type": "response",
+    "url": "https://flash.lyfngo.com/api/auth/getDynamicMenu/yh40l4gy/wbrdqgrk",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "status": "SUCCESS",
+      "message": "suc_dynamicMenuFetched",
+      "tentUuid": null,
+      "data": {
+        "userData": {
+          "mastRoleUuid": "6x5b4gg",
+          "userRole": "Owner",
+          "groupName": "fitness",
+          "tentName": "Test Non  care Microsite",
+          "tentSpecialization": null,
+          "mastTentTypeId": 75,
+          "mastTentTypeName": "Fitness Studio",
+          "tentSubscriptionExpriryDt": "2026-01-31T05:30",
+          "tentSubscriptionStatus": "true",
+          "tentMobileNumber": "7904862371",
+          "tentEmail": "careowner@putsbox.com",
+          "countryName": "Singapore",
+          "countryCode": "+91",
+          "countryTax": 7,
+          "countryTimezoneName": "Singapore",
+          "countryTimezoneOffset": "+8",
+          "currencyCode": "SGD",
+          "daysLeft": 60,
+          "dateTimeFormat": "dd/MM/yyyy",
+          "countryCurrencyMinorUnit": "2",
+          "currencyCountryName": "Singapore",
+          "countryTimezone": "(UTC +08:00) Asia/Singapore",
+          "docDriveUuid": "tp4wbx7k",
+          "tentUserProfilePicUuid": null,
+          "mastAddressVO": {
+            "addressType": null,
+            "address1": "Nandha Engineering College, Main Road, Vaikkaalmedu, Erode, Tamil Nadu, India",
+            "address2": "Peelamedu",
+            "address3": null,
+            "districtCode": null,
+            "stateCode": null,
+            "postalCode": null,
+            "countryCode": "SG",
+            "locationLatLongitude": null,
+            "mastuuid": null,
+            "countryName": "Singapore",
+            "stateName": "Central Singapore",
+            "country": {
+              "mastLookupKey": "SG",
+              "mastLookupValue": "Singapore",
+              "mastLookupType": "CNT"
+            },
+            "tentCountry": null,
+            "addressUuid": "shdx240w",
+            "state": {
+              "mastState": "Central Singapore"
+            },
+            "tentRegNo": null,
+            "city": null,
+            "cityCode": null
+          },
+          "ownerTentUserUuid": "oqwcp4p8",
+          "groupId": "e7z11j8m",
+          "totalBalance": 1000,
+          "defaultIntegrationForOnlineMeeting": "google_meet",
+          "defaultIntegrationForPayment": "Razorpay",
+          "isJitsiEnabled": false,
+          "jitsiAppId": null,
+          "isCalenderIntegrated": true,
+          "isMultipleTenant": false,
+          "isMultipleTenantForSubPractise": false,
+          "isShowMultipleTenant": false,
+          "isAccessToAllAppointment": "Yes",
+          "isAppointmentMandatory": false,
+          "startTime": "10:00:00",
+          "occupancy": 0,
+          "consult": true,
+          "endTime": "18:00:00",
+          "currencyEnable": true
+        },
+        "dynamicMenu": {
+          "subExpired": false,
+          "bottomMenu": [],
+          "rightMenu": [
+            {
+              "mastMenuUuid": "te5z3a94",
+              "featureList": [
+                {
+                  "mastFeatureName": "My profile",
+                  "mastFeatureUuid": "4d0715yn",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "My profile",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "30som6k0",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 61,
+              "mastMenuName": "My profile",
+              "mastMenuUrl": "accountdetails",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "account_circle",
+              "mastMenuHovericon": "b2bmenu220921123932.png",
+              "colourCode1": null,
+              "colourCode2": null,
+              "seq": "3",
+              "menuOrder": null,
+              "mastFeatureName": "My profile",
+              "mastMenuOrder": 1,
+              "subMenu": null,
+              "updateName": "My profile",
+              "applicableMob": true,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "1c0c9aio",
+              "featureList": [
+                {
+                  "mastFeatureName": "Subscription",
+                  "mastFeatureUuid": "zx781hfh",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Subscription",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "d6fq0jea",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 62,
+              "mastMenuName": "Subscription",
+              "mastMenuUrl": "accountsubscription",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "subscriptions",
+              "mastMenuHovericon": null,
+              "colourCode1": null,
+              "colourCode2": null,
+              "seq": "5",
+              "menuOrder": null,
+              "mastFeatureName": "Subscription",
+              "mastMenuOrder": 2,
+              "subMenu": null,
+              "updateName": "Subscription",
+              "applicableMob": false,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "q88edym5",
+              "featureList": [
+                {
+                  "mastFeatureName": "Account setting",
+                  "mastFeatureUuid": "gq5q70bk",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Account setting",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "3f3aguer",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Active devices",
+                  "mastFeatureUuid": "3qndcqaw",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Active devices",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "y1eahnuf",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Change login details",
+                  "mastFeatureUuid": "e58j1cqh",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Change login details",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "kv6z4xgr",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Change password",
+                  "mastFeatureUuid": "4smb6eqr",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Change password",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "duslo1sq",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Delete account",
+                  "mastFeatureUuid": "9cr3yb3g",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Delete account",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "8dwiqljw",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Logout",
+                  "mastFeatureUuid": "4uuu5noi",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Logout",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "ymnqk8ie",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "PIN",
+                  "mastFeatureUuid": "n53zi1zu",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "PIN",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "ooni2hx0",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 63,
+              "mastMenuName": "Account settings",
+              "mastMenuUrl": "accountsetting",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "settings",
+              "mastMenuHovericon": "b2bmenu220921123901.png",
+              "colourCode1": null,
+              "colourCode2": null,
+              "seq": "7",
+              "menuOrder": null,
+              "mastFeatureName": "Account setting",
+              "mastMenuOrder": 3,
+              "subMenu": null,
+              "updateName": "Account setting",
+              "applicableMob": true,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "qclsnfmz",
+              "featureList": [
+                {
+                  "mastFeatureName": "Practice details",
+                  "mastFeatureUuid": "8myuz66w",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Practice details",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "n2cbh5n2",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                }
+              ],
+              "mastMenuId": 64,
+              "mastMenuName": "Add new practice",
+              "mastMenuUrl": "setting",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "note_add",
+              "mastMenuHovericon": null,
+              "colourCode1": null,
+              "colourCode2": null,
+              "seq": "9",
+              "menuOrder": null,
+              "mastFeatureName": "Practice details",
+              "mastMenuOrder": 4,
+              "subMenu": null,
+              "updateName": "Practice details",
+              "applicableMob": false,
+              "display": true
+            }
+          ],
+          "topMenu": [
+            {
+              "mastMenuUuid": "v1zi5rmh",
+              "featureList": [
+                {
+                  "mastFeatureName": "Dashboard",
+                  "mastFeatureUuid": "q850sdsn",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Dashboard",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "gfftrk7q",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                }
+              ],
+              "mastMenuId": 28,
+              "mastMenuName": "Dashboard",
+              "mastMenuUrl": "dashboard",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Dashboard_icon.svg",
+              "mastMenuHovericon": "https://ik.imagekit.io/lyfngo/PROD/uploads/b2bmenu/mobile/b2bmenu240212082500_3UbssrKwB.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "2",
+              "menuOrder": null,
+              "mastFeatureName": "Dashboard",
+              "mastMenuOrder": 1,
+              "subMenu": null,
+              "updateName": "Dashboard",
+              "applicableMob": true,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "rpudaj2x",
+              "featureList": [
+                {
+                  "mastFeatureName": "Appointment",
+                  "mastFeatureUuid": "5dubtr34",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Appointment",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "55ggv4t0",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Block calendar",
+                  "mastFeatureUuid": "ts4cy9uv",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Block calendar",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "d99gvqsz",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Reminder",
+                  "mastFeatureUuid": "l7pglc4f",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Reminder",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "bsg9p1pf",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                }
+              ],
+              "mastMenuId": 29,
+              "mastMenuName": "Calendar",
+              "mastMenuUrl": "calendar",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Appointment_icon.svg",
+              "mastMenuHovericon": "https://ik.imagekit.io/lyfngo/PROD/uploads/b2bmenu/mobile/b2bmenu240212083141_4Yb3iLzLI.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "8",
+              "menuOrder": null,
+              "mastFeatureName": "Appointment",
+              "mastMenuOrder": 2,
+              "subMenu": null,
+              "updateName": "Appointment",
+              "applicableMob": true,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "irb2jeq5",
+              "featureList": [
+                {
+                  "mastFeatureName": "Client details",
+                  "mastFeatureUuid": "63jo0cd6",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Client details",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "muk9a4x2",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Health Board",
+                  "mastFeatureUuid": "aiowuuq7",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Health Board",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "qlxtorq2",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Appointment",
+                  "mastFeatureUuid": "5dubtr34",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Appointment",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "ok2cphlj",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Communication",
+                  "mastFeatureUuid": "5vur0riq",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Communication",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "0d0dubau",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Vital signs",
+                  "mastFeatureUuid": "uysm3jpd",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Vital signs",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "p8p4bef6",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Visit history",
+                  "mastFeatureUuid": "8lttd6ho",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Visit history",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "wnr4nbsv",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Files",
+                  "mastFeatureUuid": "ma7lzxzb",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Files",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "ab4azcwl",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Lab orders",
+                  "mastFeatureUuid": "0eha6odi",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Lab orders",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "1gphw5rv",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Billing",
+                  "mastFeatureUuid": "aqngsy9",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Billing",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "748hwgpy",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Package",
+                  "mastFeatureUuid": "ky0abkem",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Package",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "lef15ejv",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Treatment plan",
+                  "mastFeatureUuid": "zut4v5xn",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Treatment plan",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "mzf08fyx",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Dietplan",
+                  "mastFeatureUuid": "7f828vgr",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Dietplan",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "x3ed41qo",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Workout plan",
+                  "mastFeatureUuid": "whd5htm7",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Workout plan",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "zxn3dkg2",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Events and Forms",
+                  "mastFeatureUuid": "i778h4st",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Events and Forms",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "b0bnkmzz",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Billing history",
+                  "mastFeatureUuid": "5we4apgh",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Billing history",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "k7mx7n7k",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Client feed",
+                  "mastFeatureUuid": "2ase5hvy",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Client feed",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "av1a4bbj",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Review",
+                  "mastFeatureUuid": "dfdkluhz",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Review",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "db3r0yte",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Delete profile",
+                  "mastFeatureUuid": "naz2ucb2",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Delete profile",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "xgniefve",
+                  "isApplicableMob": true,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "AI Meal Generator",
+                  "mastFeatureUuid": "md7lhua3",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "AI Meal Generator",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "fbn86l1a",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Consultation",
+                  "mastFeatureUuid": "injy98ku",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Consultation",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "rzsmltjm",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Transcribe AI",
+                  "mastFeatureUuid": "ztkcmdao",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Transcribe AI",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "dmidxymc",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 46,
+              "mastMenuName": "Clients",
+              "mastMenuUrl": "clients",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Clients_icon.svg",
+              "mastMenuHovericon": "https://ik.imagekit.io/lyfngo/PROD/uploads/b2bmenu/mobile/b2bmenu231215071035_nFUQNmLO2.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "10",
+              "menuOrder": "1",
+              "mastFeatureName": "Client details",
+              "mastMenuOrder": 4,
+              "subMenu": null,
+              "updateName": "Client details",
+              "applicableMob": true,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "w69l324v",
+              "featureList": [
+                {
+                  "mastFeatureName": "Quick sale",
+                  "mastFeatureUuid": "edup8axj",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Quick sale",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "pdrp6smb",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 69,
+              "mastMenuName": "Quick sale",
+              "mastMenuUrl": "quicksale",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Quicksale_icon.svg",
+              "mastMenuHovericon": "https://ik.imagekit.io/lyfngo/PROD/uploads/b2bmenu/mobile/b2bmenu240212083758_0046ynf0G.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "6",
+              "menuOrder": null,
+              "mastFeatureName": "Quick sale",
+              "mastMenuOrder": 6,
+              "subMenu": null,
+              "updateName": "Quick sale",
+              "applicableMob": true,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "9tpadv0s",
+              "featureList": [
+                {
+                  "mastFeatureName": "Chat consult",
+                  "mastFeatureUuid": "64ukuzs9",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Chat consult",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "diel7siz",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 70,
+              "mastMenuName": "Chatbot",
+              "mastMenuUrl": "chats",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Consult_icon.svg",
+              "mastMenuHovericon": "https://ik.imagekit.io/lyfngo/PROD/uploads/b2bmenu/mobile/b2bmenu240212082939_sOWy7qU4b.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "1",
+              "menuOrder": null,
+              "mastFeatureName": "Chat consult",
+              "mastMenuOrder": 7,
+              "subMenu": null,
+              "updateName": "Chat consult",
+              "applicableMob": true,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "kepyav3b",
+              "featureList": [
+                {
+                  "mastFeatureName": "Profile",
+                  "mastFeatureUuid": "st7w70q7",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Profile",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "06xge8p2",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 60,
+              "mastMenuName": "Microsite",
+              "mastMenuUrl": "profile",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Microsite_icon.svg",
+              "mastMenuHovericon": "b2bmenu220610014026.png",
+              "colourCode1": "#00000",
+              "colourCode2": "#DAEAFF",
+              "seq": "23",
+              "menuOrder": null,
+              "mastFeatureName": "Profile",
+              "mastMenuOrder": 8,
+              "subMenu": null,
+              "updateName": "Profile",
+              "applicableMob": true,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "jhqaf35u",
+              "featureList": [
+                {
+                  "mastFeatureName": "Events",
+                  "mastFeatureUuid": "u22pj550",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Events",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "kn07dbwq",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 74,
+              "mastMenuName": "Events",
+              "mastMenuUrl": "events",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Events_icon.svg",
+              "mastMenuHovericon": "https://ik.imagekit.io/lyfngo/PROD/uploads/b2bmenu/mobile/b2bmenu240716082255_9Rx3afZe4.jpg",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "5",
+              "menuOrder": null,
+              "mastFeatureName": "Events",
+              "mastMenuOrder": 9,
+              "subMenu": null,
+              "updateName": "Events",
+              "applicableMob": false,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "83aapi2i",
+              "featureList": [
+                {
+                  "mastFeatureName": "Feedback",
+                  "mastFeatureUuid": "jeqi55cm",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Feedback",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "zj3743gg",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 39,
+              "mastMenuName": "Feedback",
+              "mastMenuUrl": "feedback",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Feedback_icon.svg",
+              "mastMenuHovericon": "b2bmenu220620123121.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "25",
+              "menuOrder": null,
+              "mastFeatureName": "Feedback",
+              "mastMenuOrder": 10,
+              "subMenu": null,
+              "updateName": "Feedback",
+              "applicableMob": false,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "pczj7z1v",
+              "featureList": [
+                {
+                  "mastFeatureName": "LeadCommunication",
+                  "mastFeatureUuid": "a1qmjnyx",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "LeadCommunication",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "38qa7w49",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "LeadDelete",
+                  "mastFeatureUuid": "6zrebf25",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "LeadDelete",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "s5h3k1l1",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Lead details",
+                  "mastFeatureUuid": "3tuiyok1",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Lead details",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "81cdm7bx",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "LeadEnquiry",
+                  "mastFeatureUuid": "003ko4zz",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "LeadEnquiry",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "uc6zsy13",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Leads",
+                  "mastFeatureUuid": "whawwrzr",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Leads",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "vcgwvr0s",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Transcribe AI",
+                  "mastFeatureUuid": "ztkcmdao",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Transcribe AI",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "jwa1rf4n",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 71,
+              "mastMenuName": "Leads",
+              "mastMenuUrl": "leads",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Leads_icon.svg",
+              "mastMenuHovericon": "https://ik.imagekit.io/lyfngo/PROD/uploads/b2bmenu/mobile/b2bmenu240212083935_QiHLGbJY7.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "20",
+              "menuOrder": null,
+              "mastFeatureName": "LeadCommunication",
+              "mastMenuOrder": 11,
+              "subMenu": null,
+              "updateName": "LeadCommunication",
+              "applicableMob": true,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "9jc94asj",
+              "featureList": [
+                {
+                  "mastFeatureName": "Add stock",
+                  "mastFeatureUuid": "1wnx7jgz",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Add stock",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "r3phdip7",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Consume stock",
+                  "mastFeatureUuid": "gcekevo7",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Consume stock",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "623f0o6x",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Inventory in mail",
+                  "mastFeatureUuid": "m2jkthmy",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Inventory in mail",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "skig264g",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "New item",
+                  "mastFeatureUuid": "3d8py8u",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "New item",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "5m56lvzf",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Print inventory",
+                  "mastFeatureUuid": "mgxfnkkw",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Print inventory",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "d3lyb6nf",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Purchase Order",
+                  "mastFeatureUuid": "1d63zzeb",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Purchase Order",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "oxh7fh9p",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 35,
+              "mastMenuName": "Inventory",
+              "mastMenuUrl": "inventory",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": false,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/inventory_icon.svg",
+              "mastMenuHovericon": "b2bmenu221008120205.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "18",
+              "menuOrder": null,
+              "mastFeatureName": "Add stock",
+              "mastMenuOrder": 12,
+              "subMenu": null,
+              "updateName": "Add stock",
+              "applicableMob": false,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "jvnso6n3",
+              "featureList": [
+                {
+                  "mastFeatureName": "Article",
+                  "mastFeatureUuid": "ccx5q7d1",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Article",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "hydnug1p",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Communication plan",
+                  "mastFeatureUuid": "b2nfbas8",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Communication plan",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "euiieeaa",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Reminder",
+                  "mastFeatureUuid": "jyv5buwo",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Reminder",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "uls7mctc",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "SMS Center",
+                  "mastFeatureUuid": "bz1wqnpa",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "SMS Center",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "o8f7y65g",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Wallet",
+                  "mastFeatureUuid": "krcra9dy",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Wallet",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "dg1ud1fh",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 31,
+              "mastMenuName": "Broadcast",
+              "mastMenuUrl": "communication",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Channel_icon.svg",
+              "mastMenuHovericon": "b2bmenu221008115945.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "19",
+              "menuOrder": null,
+              "mastFeatureName": "Article",
+              "mastMenuOrder": 14,
+              "subMenu": null,
+              "updateName": "Article",
+              "applicableMob": false,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "raozgbcu",
+              "featureList": [
+                {
+                  "mastFeatureName": "Attendance",
+                  "mastFeatureUuid": "eqxldolq",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Attendance",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "2qhaylfa",
+                  "isApplicableMob": true,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 73,
+              "mastMenuName": "Attendance",
+              "mastMenuUrl": "attendance",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Attendence_icon.svg",
+              "mastMenuHovericon": "https://ik.imagekit.io/lyfngo/PROD/uploads/b2bmenu/mobile/b2bmenu240224104155_GdQ0qToH0.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "29",
+              "menuOrder": null,
+              "mastFeatureName": "Attendance",
+              "mastMenuOrder": 15,
+              "subMenu": null,
+              "updateName": "Attendance",
+              "applicableMob": true,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "xkveunzu",
+              "featureList": [
+                {
+                  "mastFeatureName": "Expenses",
+                  "mastFeatureUuid": "8f9pw7ub",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Expenses",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "hvf1lq4d",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 36,
+              "mastMenuName": "Expenses",
+              "mastMenuUrl": "expenses",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": false,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Expenses_icon.svg",
+              "mastMenuHovericon": "b2bmenu221008120230.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "16",
+              "menuOrder": null,
+              "mastFeatureName": "Expenses",
+              "mastMenuOrder": 16,
+              "subMenu": null,
+              "updateName": "Expenses",
+              "applicableMob": false,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "quqi4t6o",
+              "featureList": [
+                {
+                  "mastFeatureName": "APR",
+                  "mastFeatureUuid": "kspg3yu2",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "APR",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "c59idnan",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "ATR",
+                  "mastFeatureUuid": "3qidj8fj",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "ATR",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "3beds0w5",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Attendance",
+                  "mastFeatureUuid": "eqxldolq",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Attendance",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "yvbvnyt3",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "BPR",
+                  "mastFeatureUuid": "2ii2ecj1",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "BPR",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "mtyinl3w",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "EDS",
+                  "mastFeatureUuid": "cqu5yyjs",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "EDS",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "nks358ws",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "IDR",
+                  "mastFeatureUuid": "1w5ad7cp",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "IDR",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "6rwdkezm",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Invoiced details",
+                  "mastFeatureUuid": "h0pn71u3",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Invoiced details",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "yk29nloc",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "LDR",
+                  "mastFeatureUuid": "ihw7rw6x",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "LDR",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "45ttbs1w",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "New patients",
+                  "mastFeatureUuid": "5fmfaf6p",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "New patients",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "17kgcpn8",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "NPR",
+                  "mastFeatureUuid": "oks9v8uw",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "NPR",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "2d6eto4c",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "PAR",
+                  "mastFeatureUuid": "0fpczv0g",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "PAR",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "2fiok6xh",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "reportAppointment",
+                  "mastFeatureUuid": "7v17af1e",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "reportAppointment",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "wpknlne4",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "reportDistributor",
+                  "mastFeatureUuid": "uqdej8p5",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "reportDistributor",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "kk39cva6",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "reportMembership",
+                  "mastFeatureUuid": "68vrpneq",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "reportMembership",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "hpdxksh0",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Reports",
+                  "mastFeatureUuid": "d6si5r7h",
+                  "permissions": {
+                    "isCreate": false,
+                    "isRead": true,
+                    "isUpdate": false,
+                    "isDelete": false
+                  },
+                  "updateName": "Reports",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "j8kqve30",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Reports in mail",
+                  "mastFeatureUuid": "p4hujroa",
+                  "permissions": {
+                    "isCreate": false,
+                    "isRead": true,
+                    "isUpdate": false,
+                    "isDelete": false
+                  },
+                  "updateName": "Reports in mail",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "z1hrs54v",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "SSR",
+                  "mastFeatureUuid": "evz28mdq",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "SSR",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "3rasy47c",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                }
+              ],
+              "mastMenuId": 32,
+              "mastMenuName": "Reports",
+              "mastMenuUrl": "report",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Reports_icon.svg",
+              "mastMenuHovericon": "b2bmenu230831084939.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "30",
+              "menuOrder": null,
+              "mastFeatureName": "APR",
+              "mastMenuOrder": 17,
+              "subMenu": null,
+              "updateName": null,
+              "applicableMob": false,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "0nuzcsoa",
+              "featureList": [
+                {
+                  "mastFeatureName": "Activities",
+                  "mastFeatureUuid": "6g1uvtnx",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Activities",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "5faqynta",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                }
+              ],
+              "mastMenuId": 37,
+              "mastMenuName": "Activities",
+              "mastMenuUrl": "activities",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": false,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/activities.svg",
+              "mastMenuHovericon": "b2bmenu220620012815.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "21",
+              "menuOrder": null,
+              "mastFeatureName": "Activities",
+              "mastMenuOrder": 18,
+              "subMenu": null,
+              "updateName": "Activities",
+              "applicableMob": false,
+              "display": true
+            },
+            {
+              "mastMenuUuid": "qb4j8f56",
+              "featureList": [
+                {
+                  "mastFeatureName": "Access manager",
+                  "mastFeatureUuid": "lgprzzp8",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Access manager",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "noe236gr",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Auto ID generation",
+                  "mastFeatureUuid": "wgc7laue",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Auto ID generation",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "w8nbdvsj",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Customize",
+                  "mastFeatureUuid": "4a060c7y",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Customize",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "qqcrjr06",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Diet Lifestyle",
+                  "mastFeatureUuid": "dg5fboty",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Diet Lifestyle",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "fwi4uega",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Dietplan",
+                  "mastFeatureUuid": "7f828vgr",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Dietplan",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "sl10qshn",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Field Customization",
+                  "mastFeatureUuid": "fgf1f9rh",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Field Customization",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "3u0ppf7o",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Import Export ",
+                  "mastFeatureUuid": "4butglgg",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Import Export ",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "ew45ggur",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Lab Order",
+                  "mastFeatureUuid": "yuif2gzz",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Lab Order",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "yegamc15",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Package",
+                  "mastFeatureUuid": "ky0abkem",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Package",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "6ga35j53",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Patient group",
+                  "mastFeatureUuid": "1xr901t5",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Patient group",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "nl4tazop",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Payment modes",
+                  "mastFeatureUuid": "jbx7z6w1",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Payment modes",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "pxamwnz6",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Practice details",
+                  "mastFeatureUuid": "8myuz66w",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Practice details",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "1rkmi9j4",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Pricing catalog",
+                  "mastFeatureUuid": "vscfjyut",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Pricing catalog",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "xy6z3fbt",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Settings calendar",
+                  "mastFeatureUuid": "t4v3sq35",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Settings calendar",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "rj858ex2",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Settings communication",
+                  "mastFeatureUuid": "q14n8w7u",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Settings communication",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "k06bx5db",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Settings integration",
+                  "mastFeatureUuid": "yctvpu1u",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Settings integration",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "z9lqixpw",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Settings notification",
+                  "mastFeatureUuid": "pjiqqrab",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Settings notification",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "6d12kq3r",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Staff management",
+                  "mastFeatureUuid": "gxhap5qm",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Staff management",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "bx5gcrls",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Tax catalog",
+                  "mastFeatureUuid": "h6cwhci",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Tax catalog",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "ulqhipgq",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                },
+                {
+                  "mastFeatureName": "Whatsapp template",
+                  "mastFeatureUuid": "yswplgdl",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Whatsapp template",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "10u8iy7j",
+                  "isApplicableMob": false,
+                  "isApprove": false
+                },
+                {
+                  "mastFeatureName": "Workout plan",
+                  "mastFeatureUuid": "whd5htm7",
+                  "permissions": {
+                    "isCreate": true,
+                    "isRead": true,
+                    "isUpdate": true,
+                    "isDelete": true
+                  },
+                  "updateName": "Workout plan",
+                  "isDisplay": true,
+                  "menuFeatureUuid": "ok61p6i4",
+                  "isApplicableMob": false,
+                  "isApprove": true
+                }
+              ],
+              "mastMenuId": 33,
+              "mastMenuName": "Settings",
+              "mastMenuUrl": "setting",
+              "mastParentMenuId": null,
+              "masterMenuStatus": true,
+              "commonMenuStatus": true,
+              "mastMenuDefaulticon": "https://ik.imagekit.io/LyfngoDev/B2B_Flash/Main_menu_icons/Settings_icon.svg",
+              "mastMenuHovericon": "b2bmenu230831085220.png",
+              "colourCode1": "#000000",
+              "colourCode2": "#DAEAFF",
+              "seq": "4",
+              "menuOrder": null,
+              "mastFeatureName": "Access manager",
+              "mastMenuOrder": 19,
+              "subMenu": null,
+              "updateName": "Access manager",
+              "applicableMob": false,
+              "display": true
+            }
+          ]
+        }
+      }
+    },
+    "timestamp": 1764659616323
+  },
+  {
+    "type": "response",
+    "url": "https://flash.lyfngo.com/api/tenantMaster/getMedeAccessRole/wbrdqgrk",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "message": "suc_accessRoleFetched",
+      "status": "success",
+      "data": [
+        {
+          "mastRoleUuid": "71oj69bq",
+          "mastRoleName": "Admin",
+          "mastRoleDescription": "Administrator",
+          "tentTypeName": "Fitness Studio",
+          "mastTentTypeId": 75,
+          "isSpeciality": false,
+          "isNotificationAllowedForAllUsers": true,
+          "isNotificationAllowed": false,
+          "isDiscountCommission": false
+        },
+        {
+          "mastRoleUuid": "6x5b4gg",
+          "mastRoleName": "Owner",
+          "mastRoleDescription": "Owner",
+          "tentTypeName": "Fitness Studio",
+          "mastTentTypeId": 75,
+          "isSpeciality": true,
+          "isNotificationAllowedForAllUsers": false,
+          "isNotificationAllowed": false,
+          "isDiscountCommission": false
+        },
+        {
+          "mastRoleUuid": "2yv1uxjj",
+          "mastRoleName": "Receptionist",
+          "mastRoleDescription": "Serves visitors by greeting, welcoming, and directing them appropriately. Notifies company personnel of visitor arrival. Maintains security and telecommunications system. Informs visitors by answering or referring inquiries",
+          "tentTypeName": "Fitness Studio",
+          "mastTentTypeId": 75,
+          "isSpeciality": false,
+          "isNotificationAllowedForAllUsers": false,
+          "isNotificationAllowed": false,
+          "isDiscountCommission": false
+        },
+        {
+          "mastRoleUuid": "ktwemku5",
+          "mastRoleName": "Trainer",
+          "mastRoleDescription": "A trainer is a person who trained and teaches a particular person to become a professional on which he is trained on",
+          "tentTypeName": "Fitness Studio",
+          "mastTentTypeId": 75,
+          "isSpeciality": true,
+          "isNotificationAllowedForAllUsers": false,
+          "isNotificationAllowed": true,
+          "isDiscountCommission": false
+        }
+      ]
+    },
+    "timestamp": 1764659616559
+  },
+  {
+    "type": "response",
+    "url": "https://flash.lyfngo.com/api/tenant/saveUserLoginTime/yh40l4gy",
+    "method": "POST",
+    "status": 200,
+    "body": {
+      "status": "success",
+      "message": "suc_tentUserUpdated",
+      "tentUuid": "wbrdqgrk",
+      "data": "yh40l4gy"
+    },
+    "timestamp": 1764659616748
+  },
+  {
+    "type": "request",
+    "url": "https://flash.lyfngo.com/api/tenant/getPracticeList/oqwcp4p8",
+    "method": "GET",
+    "payload": null,
+    "timestamp": 1764659617882
+  },
+  {
+    "type": "response",
+    "url": "https://flash.lyfngo.com/api/tenantMaster/getTentUserByRole/wbrdqgrk/all",
+    "method": "GET",
+    "status": 200,
+    "body": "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",
+    "timestamp": 1764659617998
+  }
+]
