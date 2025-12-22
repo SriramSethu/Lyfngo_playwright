@@ -1,0 +1,14 @@
+Failed to attach API logs: TypeError: testInfo.attach is not a function
+    at finalizeApiLogs (C:\Users\sjsri\Desktop\automation\src\utils\apiCaller.js:29:14)
+    at C:\Users\sjsri\Desktop\automation\src\tests\login.spec.js:18:24
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at processImmediate (node:internal/timers:453:9)
+    at process.callbackTrampoline (node:internal/async_hooks:130:17)
+    at C:\Users\sjsri\Desktop\automation\node_modules\playwright\lib\worker\workerMain.js:322:9
+    at C:\Users\sjsri\Desktop\automation\node_modules\playwright\lib\worker\testInfo.js:311:11
+    at TimeoutManager.withRunnable (C:\Users\sjsri\Desktop\automation\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (C:\Users\sjsri\Desktop\automation\node_modules\playwright\lib\worker\testInfo.js:309:7)
+    at C:\Users\sjsri\Desktop\automation\node_modules\playwright\lib\worker\workerMain.js:320:7
+    at WorkerMain._runTest (C:\Users\sjsri\Desktop\automation\node_modules\playwright\lib\worker\workerMain.js:295:5)
+    at WorkerMain.runTestGroup (C:\Users\sjsri\Desktop\automation\node_modules\playwright\lib\worker\workerMain.js:199:11)
+    at process.<anonymous> (C:\Users\sjsri\Desktop\automation\node_modules\playwright\lib\common\process.js:65:22)

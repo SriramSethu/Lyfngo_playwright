@@ -1,0 +1,676 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e7]:
+      - banner [ref=e8]:
+        - img [ref=e10]
+      - generic [ref=e11]:
+        - navigation [ref=e12]:
+          - link [ref=e13] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e15]
+            - generic [ref=e17]: Dashboards
+        - navigation [ref=e18]:
+          - link [ref=e19] [cursor=pointer]:
+            - /url: /dashboardai
+            - img [ref=e21]
+            - generic [ref=e23]: Dashboard AI
+        - navigation [ref=e24]:
+          - link [ref=e25] [cursor=pointer]:
+            - /url: /calendar
+            - img [ref=e27]
+            - generic [ref=e29]: Calendar
+        - navigation [ref=e30]:
+          - link [ref=e31] [cursor=pointer]:
+            - /url: /clients
+            - img [ref=e33]
+            - generic [ref=e35]: Patients
+        - navigation [ref=e36]:
+          - link [ref=e37] [cursor=pointer]:
+            - /url: /leads
+            - img [ref=e39]
+            - generic [ref=e41]: Leads
+        - navigation [ref=e42]:
+          - link [ref=e43] [cursor=pointer]:
+            - /url: /inventory
+            - img [ref=e45]
+            - generic [ref=e47]: Inventory
+        - navigation [ref=e48]:
+          - link [ref=e49] [cursor=pointer]:
+            - /url: /quicksale
+            - img [ref=e51]
+            - generic [ref=e53]: Quicksales
+        - navigation [ref=e54]:
+          - link [ref=e55] [cursor=pointer]:
+            - /url: /expenses
+            - img [ref=e57]
+            - generic [ref=e59]: Expenses
+        - navigation [ref=e60]:
+          - link [ref=e61] [cursor=pointer]:
+            - /url: /report
+            - img [ref=e63]
+            - generic [ref=e65]: Reports
+        - navigation [ref=e66]:
+          - link [ref=e67] [cursor=pointer]:
+            - /url: /activities
+            - img [ref=e69]
+            - generic [ref=e71]: Activities
+        - navigation [ref=e72]:
+          - link [ref=e73] [cursor=pointer]:
+            - /url: /pharma
+            - img [ref=e75]
+            - generic [ref=e77]: Pharmacy
+        - navigation [ref=e78]:
+          - link [ref=e79] [cursor=pointer]:
+            - /url: /products
+            - img [ref=e81]
+            - generic [ref=e83]: Products
+        - navigation [ref=e84]:
+          - link [ref=e85] [cursor=pointer]:
+            - /url: /chats
+            - img [ref=e87]
+            - generic [ref=e89]: Chatbot
+        - navigation [ref=e90]:
+          - link [ref=e91] [cursor=pointer]:
+            - /url: /profile
+            - img [ref=e93]
+            - generic [ref=e95]: Microsite
+        - navigation [ref=e96]:
+          - link [ref=e97] [cursor=pointer]:
+            - /url: /events
+            - img [ref=e99]
+            - generic [ref=e101]: Events
+        - navigation [ref=e102]:
+          - link [ref=e103] [cursor=pointer]:
+            - /url: /consult
+            - img [ref=e105]
+            - generic [ref=e107]: Chat bots
+        - navigation [ref=e108]:
+          - link [ref=e109] [cursor=pointer]:
+            - /url: /attendance
+            - img [ref=e111]
+            - generic [ref=e113]: Attendance
+        - navigation [ref=e114]:
+          - link [ref=e115] [cursor=pointer]:
+            - /url: /setting
+            - img [ref=e117]
+            - generic [ref=e119]: Settings
+        - navigation [ref=e120]:
+          - link [ref=e121] [cursor=pointer]:
+            - /url: /feedback
+            - img [ref=e123]
+            - generic [ref=e125]: Feedbacks
+        - separator [ref=e126]
+        - generic [ref=e127]:
+          - heading [level=6] [ref=e128]: Powered by
+          - img [ref=e129]
+          - img [ref=e130]
+    - main [ref=e131]:
+      - generic [ref=e134]:
+        - generic [ref=e139]:
+          - combobox [ref=e140]
+          - progressbar [ref=e141]:
+            - img [ref=e142]
+        - generic [ref=e144]:
+          - generic [ref=e146]:
+            - generic [ref=e150]:
+              - combobox [ref=e151]: Mobile No
+              - button [ref=e153] [cursor=pointer]:
+                - img [ref=e154]
+              - group
+            - generic [ref=e161]:
+              - combobox [ref=e162]
+              - button [ref=e164] [cursor=pointer]:
+                - img [ref=e165]
+              - group
+          - button [ref=e167] [cursor=pointer]:
+            - img [ref=e168]
+          - button [ref=e170] [cursor=pointer]:
+            - img [ref=e171]
+          - button [ref=e173] [cursor=pointer]:
+            - img [ref=e174]
+          - button [ref=e177] [cursor=pointer]:
+            - img [ref=e178]
+          - button [ref=e181] [cursor=pointer]:
+            - img [ref=e183]
+          - separator [ref=e185]
+          - button [ref=e187] [cursor=pointer]:
+            - generic [ref=e188]:
+              - paragraph [ref=e189]: Hello, User
+              - paragraph [ref=e190]: Owner
+            - img [ref=e192]
+      - generic [ref=e195]:
+        - generic [ref=e196]:
+          - heading [level=6] [ref=e198]: Dashboards
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - generic [ref=e202]:
+                - generic [ref=e204]:
+                  - textbox [ref=e205]:
+                    - /placeholder: dd/mm/yyyy
+                    - text: 19/12/2025
+                  - group
+                - generic [ref=e206]: to
+                - generic [ref=e208]:
+                  - textbox [ref=e209]:
+                    - /placeholder: dd/mm/yyyy
+                    - text: 19/12/2025
+                  - group
+              - button [ref=e211] [cursor=pointer]:
+                - img [ref=e212]
+            - button [ref=e214] [cursor=pointer]:
+              - img [ref=e215]
+        - generic [ref=e218]:
+          - generic [ref=e220]:
+            - heading [level=6] [ref=e221]:
+              - img [ref=e223]
+              - text: Analytics
+            - generic [ref=e225]:
+              - generic [ref=e226] [cursor=pointer]:
+                - generic [ref=e227]:
+                  - img [ref=e229]
+                  - paragraph [ref=e231]: Customers
+                - generic [ref=e232]:
+                  - heading [level=6] [ref=e233]: "0"
+                  - generic [ref=e234]:
+                    - generic [ref=e235]:
+                      - img
+                    - paragraph [ref=e236]:
+                      - generic [ref=e237]: 0.00%
+                      - text: below projected
+              - generic [ref=e238] [cursor=pointer]:
+                - generic [ref=e239]:
+                  - img [ref=e241]
+                  - paragraph [ref=e243]: Appointments
+                - generic [ref=e244]:
+                  - heading [level=6] [ref=e245]: "0"
+                  - generic [ref=e246]:
+                    - generic [ref=e247]:
+                      - img
+                    - paragraph [ref=e248]:
+                      - generic [ref=e249]: 0.00%
+                      - text: below projected
+              - generic [ref=e250]:
+                - generic [ref=e251]:
+                  - img [ref=e253]
+                  - paragraph [ref=e255]: Revenue
+                - generic [ref=e256]:
+                  - heading [level=6] [ref=e257]: ₹ 0.00
+                  - generic [ref=e258]:
+                    - generic [ref=e259]:
+                      - img
+                    - paragraph [ref=e260]:
+                      - generic [ref=e261]: 0.00%
+                      - text: below projected
+              - generic [ref=e262]:
+                - generic [ref=e263]:
+                  - img [ref=e265]
+                  - paragraph [ref=e267]: Growth
+                - generic [ref=e268]:
+                  - heading [level=6] [ref=e269]: 0.00%
+                  - generic [ref=e270]:
+                    - generic [ref=e271]:
+                      - img
+                    - paragraph [ref=e272]:
+                      - generic [ref=e273]: 0%
+                      - text: below projected
+          - generic [ref=e276]:
+            - generic [ref=e277]:
+              - heading [level=6] [ref=e278]:
+                - img [ref=e280]
+                - text: Total sales
+              - group [ref=e282]:
+                - button [ref=e283] [cursor=pointer]: All
+                - button [ref=e284] [cursor=pointer]: Appointments
+                - button [ref=e285] [cursor=pointer]: Other Sales
+            - img [ref=e289]:
+              - generic [ref=e291]:
+                - generic [ref=e292] [cursor=pointer]:
+                  - generic [ref=e293]:
+                    - img
+                  - generic [ref=e294]:
+                    - generic:
+                      - generic:
+                        - paragraph: Appointments
+                        - paragraph: ₹ 0.00
+                      - paragraph: 0%
+                - generic [ref=e295] [cursor=pointer]:
+                  - generic [ref=e296]:
+                    - img
+                  - generic [ref=e297]:
+                    - generic:
+                      - generic:
+                        - paragraph: Package
+                        - paragraph: ₹ 0.00
+                      - paragraph: 0%
+                - generic [ref=e298] [cursor=pointer]:
+                  - generic [ref=e299]:
+                    - img
+                  - generic [ref=e300]:
+                    - generic:
+                      - generic:
+                        - paragraph: Quick sale
+                        - paragraph: ₹ 0.00
+                      - paragraph: 0%
+                - generic [ref=e301] [cursor=pointer]:
+                  - generic [ref=e302]:
+                    - img
+                  - generic [ref=e303]:
+                    - generic:
+                      - generic:
+                        - paragraph: Lab orders
+                        - paragraph: ₹ 0.00
+                      - paragraph: 0%
+              - generic [ref=e308]:
+                - generic: Total
+                - generic: ₹ 0
+          - generic [ref=e311]:
+            - generic [ref=e312]:
+              - heading [level=6] [ref=e313]:
+                - img [ref=e315]
+                - text: Revenue chart
+              - heading [level=6] [ref=e318]:
+                - text: "Total:"
+                - generic [ref=e319]: ₹ 0.00
+            - generic [ref=e321]:
+              - img [ref=e322]:
+                - generic [ref=e325]:
+                  - generic [ref=e326]: "2"
+                  - generic [ref=e327]: "1.5"
+                  - generic [ref=e328]: "1"
+                  - generic [ref=e329]: "0.5"
+                  - generic [ref=e330]: "0"
+                - generic [ref=e343]:
+                  - generic [ref=e344]: 17 Dec
+                  - generic [ref=e345]: 18 Dec
+                  - generic [ref=e346]: 19 Dec
+                  - generic [ref=e347]: 20 Dec
+              - generic [ref=e348]:
+                - generic [ref=e349] [cursor=pointer]:
+                  - img
+                - generic [ref=e350] [cursor=pointer]:
+                  - img
+                - generic [ref=e351] [cursor=pointer]:
+                  - img
+                - generic [ref=e352] [cursor=pointer]:
+                  - img
+                - generic:
+                  - generic: Download SVG
+                  - generic: Download PNG
+                  - generic: Download CSV
+          - generic [ref=e355]:
+            - generic [ref=e356]:
+              - heading [level=6] [ref=e357]:
+                - img [ref=e359]
+                - text: Top performers at your establishment
+              - generic [ref=e363]:
+                - combobox [ref=e364] [cursor=pointer]: All
+                - textbox: all
+                - img
+                - group
+            - generic [ref=e366]:
+              - generic [ref=e367]:
+                - img
+              - heading [level=6] [ref=e368] [cursor=pointer]: Click here to add All
+          - generic [ref=e371]:
+            - generic [ref=e372]:
+              - heading [level=6] [ref=e374]:
+                - img [ref=e376]
+                - text: Package expiry
+              - generic [ref=e378]:
+                - generic [ref=e381]:
+                  - textbox [ref=e382]:
+                    - /placeholder: Search Patient Name
+                  - img [ref=e384]
+                  - group
+                - generic [ref=e388]:
+                  - generic: Select status
+                  - generic [ref=e389]:
+                    - combobox [ref=e390]
+                    - button [ref=e392] [cursor=pointer]:
+                      - img [ref=e393]
+                    - group:
+                      - generic: Select status
+                - generic [ref=e395]:
+                  - generic [ref=e397]:
+                    - generic [ref=e399]:
+                      - textbox [ref=e400]:
+                        - /placeholder: dd/mm/yyyy
+                        - text: 19/12/2025
+                      - group
+                    - generic [ref=e401]: to
+                    - generic [ref=e403]:
+                      - textbox [ref=e404]:
+                        - /placeholder: dd/mm/yyyy
+                        - text: 19/12/2025
+                      - group
+                  - button [ref=e406] [cursor=pointer]:
+                    - img [ref=e407]
+            - generic [ref=e409]:
+              - grid [ref=e411]:
+                - generic [ref=e412]:
+                  - rowgroup [ref=e414]:
+                    - row [ref=e415]:
+                      - columnheader [ref=e416] [cursor=pointer]:
+                        - generic [ref=e420]: Patient name
+                        - img [ref=e422]
+                      - columnheader [ref=e424] [cursor=pointer]:
+                        - generic [ref=e428]: Mobile number
+                        - img [ref=e430]
+                      - columnheader [ref=e432] [cursor=pointer]:
+                        - generic [ref=e436]: Package name
+                        - img [ref=e438]
+                      - columnheader [ref=e440] [cursor=pointer]:
+                        - generic [ref=e444]: Date of join
+                        - img [ref=e446]
+                      - columnheader [ref=e448] [cursor=pointer]:
+                        - generic [ref=e452]: Date of expiry
+                        - img [ref=e454]
+                      - columnheader [ref=e456] [cursor=pointer]:
+                        - generic [ref=e460]: Duration & Sessions
+                        - img [ref=e462]
+                      - columnheader [ref=e464] [cursor=pointer]:
+                        - generic [ref=e468]: Status
+                        - img [ref=e470]
+                  - generic [ref=e474]:
+                    - row [ref=e475] [cursor=pointer]:
+                      - cell [ref=e476]
+                      - cell [ref=e478]
+                      - cell [ref=e480]
+                      - cell [ref=e482]
+                      - cell [ref=e484]
+                      - cell [ref=e486]
+                      - cell [ref=e488]
+                    - row [ref=e490] [cursor=pointer]:
+                      - cell [ref=e491]
+                      - cell [ref=e493]
+                      - cell [ref=e495]
+                      - cell [ref=e497]
+                      - cell [ref=e499]
+                      - cell [ref=e501]
+                      - cell [ref=e503]
+                    - row [ref=e505] [cursor=pointer]:
+                      - cell [ref=e506]
+                      - cell [ref=e508]
+                      - cell [ref=e510]
+                      - cell [ref=e512]
+                      - cell [ref=e514]
+                      - cell [ref=e516]
+                      - cell [ref=e518]
+                    - row [ref=e520] [cursor=pointer]:
+                      - cell [ref=e521]
+                      - cell [ref=e523]
+                      - cell [ref=e525]
+                      - cell [ref=e527]
+                      - cell [ref=e529]
+                      - cell [ref=e531]
+                      - cell [ref=e533]
+                    - row [ref=e535] [cursor=pointer]:
+                      - cell [ref=e536]
+                      - cell [ref=e538]
+                      - cell [ref=e540]
+                      - cell [ref=e542]
+                      - cell [ref=e544]
+                      - cell [ref=e546]
+                      - cell [ref=e548]
+                - generic [ref=e553]:
+                  - paragraph [ref=e554]: "Rows per page:"
+                  - generic [ref=e555]:
+                    - combobox [ref=e556] [cursor=pointer]: "5"
+                    - textbox: "5"
+                    - img
+                  - paragraph [ref=e557]: 0–0 of 0
+                  - generic [ref=e558]:
+                    - button [disabled]:
+                      - img
+                    - button [disabled]:
+                      - img
+              - generic [ref=e559]:
+                - img
+          - generic [ref=e562]:
+            - generic [ref=e563]:
+              - heading [level=6] [ref=e565]:
+                - img [ref=e567]
+                - text: Diet plan expiry
+              - generic [ref=e569]:
+                - generic [ref=e572]:
+                  - textbox [ref=e573]:
+                    - /placeholder: Search client list
+                  - img [ref=e575]
+                  - group
+                - generic [ref=e577]:
+                  - generic [ref=e579]:
+                    - generic [ref=e581]:
+                      - textbox [ref=e582]:
+                        - /placeholder: dd/mm/yyyy
+                        - text: 19/12/2025
+                      - group
+                    - generic [ref=e583]: to
+                    - generic [ref=e585]:
+                      - textbox [ref=e586]:
+                        - /placeholder: dd/mm/yyyy
+                        - text: 19/12/2025
+                      - group
+                  - button [ref=e588] [cursor=pointer]:
+                    - img [ref=e589]
+            - generic [ref=e591]:
+              - grid [ref=e593]:
+                - generic [ref=e594]:
+                  - rowgroup [ref=e596]:
+                    - row [ref=e597]:
+                      - columnheader [ref=e598] [cursor=pointer]:
+                        - generic [ref=e602]: Client name
+                        - img [ref=e604]
+                      - columnheader [ref=e606] [cursor=pointer]:
+                        - generic [ref=e610]: Client ID
+                        - img [ref=e612]
+                      - columnheader [ref=e614] [cursor=pointer]:
+                        - generic [ref=e618]: Mobile number
+                        - img [ref=e620]
+                      - columnheader [ref=e622] [cursor=pointer]:
+                        - generic [ref=e626]: Diet plan name
+                        - img [ref=e628]
+                      - columnheader [ref=e630] [cursor=pointer]:
+                        - generic [ref=e634]: Assigned date
+                        - img [ref=e636]
+                      - columnheader [ref=e638] [cursor=pointer]:
+                        - generic [ref=e642]: Expiry date
+                        - img [ref=e644]
+                      - columnheader [ref=e646] [cursor=pointer]:
+                        - generic [ref=e650]: Status
+                        - img [ref=e652]
+                  - generic [ref=e656]:
+                    - row [ref=e657] [cursor=pointer]:
+                      - cell [ref=e658]
+                      - cell [ref=e660]
+                      - cell [ref=e662]
+                      - cell [ref=e664]
+                      - cell [ref=e666]
+                      - cell [ref=e668]
+                      - cell [ref=e670]
+                    - row [ref=e672] [cursor=pointer]:
+                      - cell [ref=e673]
+                      - cell [ref=e675]
+                      - cell [ref=e677]
+                      - cell [ref=e679]
+                      - cell [ref=e681]
+                      - cell [ref=e683]
+                      - cell [ref=e685]
+                    - row [ref=e687] [cursor=pointer]:
+                      - cell [ref=e688]
+                      - cell [ref=e690]
+                      - cell [ref=e692]
+                      - cell [ref=e694]
+                      - cell [ref=e696]
+                      - cell [ref=e698]
+                      - cell [ref=e700]
+                    - row [ref=e702] [cursor=pointer]:
+                      - cell [ref=e703]
+                      - cell [ref=e705]
+                      - cell [ref=e707]
+                      - cell [ref=e709]
+                      - cell [ref=e711]
+                      - cell [ref=e713]
+                      - cell [ref=e715]
+                    - row [ref=e717] [cursor=pointer]:
+                      - cell [ref=e718]
+                      - cell [ref=e720]
+                      - cell [ref=e722]
+                      - cell [ref=e724]
+                      - cell [ref=e726]
+                      - cell [ref=e728]
+                      - cell [ref=e730]
+                - generic [ref=e735]:
+                  - paragraph [ref=e736]: "Rows per page:"
+                  - generic [ref=e737]:
+                    - combobox [ref=e738] [cursor=pointer]: "5"
+                    - textbox: "5"
+                    - img
+                  - paragraph [ref=e739]: 0–0 of 0
+                  - generic [ref=e740]:
+                    - button [disabled]:
+                      - img
+                    - button [disabled]:
+                      - img
+              - generic [ref=e741]:
+                - img
+          - generic [ref=e744]:
+            - generic [ref=e745]:
+              - heading [level=6] [ref=e747]:
+                - img [ref=e749]
+                - text: Payment Pending Status
+              - generic [ref=e751]:
+                - group [ref=e753]:
+                  - button [ref=e754] [cursor=pointer]: Due Date
+                  - button [ref=e755] [cursor=pointer]: Bill Date
+                - generic [ref=e759]:
+                  - combobox [ref=e760]: All
+                  - button [ref=e762] [cursor=pointer]:
+                    - img [ref=e763]
+                  - group
+                - generic [ref=e765]:
+                  - generic [ref=e767]:
+                    - generic [ref=e769]:
+                      - textbox [ref=e770]:
+                        - /placeholder: dd/mm/yyyy
+                        - text: 19/11/2025
+                      - group
+                    - generic [ref=e771]: to
+                    - generic [ref=e773]:
+                      - textbox [ref=e774]:
+                        - /placeholder: dd/mm/yyyy
+                        - text: 19/12/2025
+                      - group
+                  - button [ref=e776] [cursor=pointer]:
+                    - img [ref=e777]
+            - generic [ref=e779]:
+              - paragraph [ref=e780]: Appointments
+              - paragraph [ref=e782]: Package
+              - paragraph [ref=e784]: Quick sale
+            - generic [ref=e800]:
+              - paragraph [ref=e801]: "Rows per page:"
+              - generic [ref=e802]:
+                - combobox [ref=e803] [cursor=pointer]: "10"
+                - textbox: "10"
+                - img
+              - paragraph [ref=e804]: 0–0 of 0
+              - generic [ref=e805]:
+                - button [disabled]:
+                  - img
+                - button [disabled]:
+                  - img
+          - generic [ref=e808]:
+            - generic [ref=e809]:
+              - heading [level=6] [ref=e811]:
+                - img [ref=e813]
+                - text: Birthday List
+              - generic [ref=e815]:
+                - button [ref=e816] [cursor=pointer]: Sent to Broadcast
+                - generic [ref=e817]:
+                  - generic [ref=e819]:
+                    - generic [ref=e821]:
+                      - textbox [ref=e822]:
+                        - /placeholder: dd/mm/yyyy
+                        - text: 19/12/2025
+                      - group
+                    - generic [ref=e823]: to
+                    - generic [ref=e825]:
+                      - textbox [ref=e826]:
+                        - /placeholder: dd/mm/yyyy
+                        - text: 26/12/2025
+                      - group
+                  - button [ref=e828] [cursor=pointer]:
+                    - img [ref=e829]
+            - generic [ref=e831]:
+              - grid [ref=e832]:
+                - generic [ref=e833]:
+                  - rowgroup [ref=e835]:
+                    - row [ref=e836]:
+                      - columnheader [ref=e837] [cursor=pointer]:
+                        - generic [ref=e841]: Name
+                      - columnheader [ref=e842] [cursor=pointer]:
+                        - generic [ref=e846]: Patients ID
+                      - columnheader [ref=e847] [cursor=pointer]:
+                        - generic [ref=e851]: Date of Birth
+                      - columnheader [ref=e852] [cursor=pointer]:
+                        - generic [ref=e856]: Mobile Number
+                      - columnheader [ref=e857] [cursor=pointer]:
+                        - generic [ref=e861]: Date of join
+                      - columnheader [ref=e862] [cursor=pointer]:
+                        - generic [ref=e866]: Status
+                  - generic [ref=e869]:
+                    - row [ref=e870]:
+                      - cell [ref=e871]
+                      - cell [ref=e873]
+                      - cell [ref=e875]
+                      - cell [ref=e877]
+                      - cell [ref=e879]
+                      - cell [ref=e881]
+                    - row [ref=e884]:
+                      - cell [ref=e885]
+                      - cell [ref=e887]
+                      - cell [ref=e889]
+                      - cell [ref=e891]
+                      - cell [ref=e893]
+                      - cell [ref=e895]
+                    - row [ref=e898]:
+                      - cell [ref=e899]
+                      - cell [ref=e901]
+                      - cell [ref=e903]
+                      - cell [ref=e905]
+                      - cell [ref=e907]
+                      - cell [ref=e909]
+                    - row [ref=e912]:
+                      - cell [ref=e913]
+                      - cell [ref=e915]
+                      - cell [ref=e917]
+                      - cell [ref=e919]
+                      - cell [ref=e921]
+                      - cell [ref=e923]
+                    - row [ref=e926]:
+                      - cell [ref=e927]
+                      - cell [ref=e929]
+                      - cell [ref=e931]
+                      - cell [ref=e933]
+                      - cell [ref=e935]
+                      - cell [ref=e937]
+                - generic [ref=e943]:
+                  - paragraph [ref=e944]: "Rows per page:"
+                  - generic [ref=e945]:
+                    - combobox [ref=e946] [cursor=pointer]: "5"
+                    - textbox: "5"
+                    - img
+                  - paragraph [ref=e947]: 0–0 of 0
+                  - generic [ref=e948]:
+                    - button [disabled]:
+                      - img
+                    - button [disabled]:
+                      - img
+              - generic [ref=e949]:
+                - img
+  - dialog [ref=e953]:
+    - button "animation" [ref=e956] [cursor=pointer]:
+      - img [ref=e957]
+```

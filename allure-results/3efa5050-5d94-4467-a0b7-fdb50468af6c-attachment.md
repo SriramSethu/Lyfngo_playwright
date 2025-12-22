@@ -1,0 +1,438 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e7]:
+      - banner [ref=e8]:
+        - img "Hello, User" [ref=e10]
+      - generic [ref=e11]:
+        - navigation [ref=e12]:
+          - link "icon Dashboards" [ref=e13] [cursor=pointer]:
+            - /url: /dashboard
+            - img "icon" [ref=e15]
+            - generic [ref=e17]: Dashboards
+        - navigation [ref=e18]:
+          - link "icon Dashboard AI" [ref=e19] [cursor=pointer]:
+            - /url: /dashboardai
+            - img "icon" [ref=e21]
+            - generic [ref=e23]: Dashboard AI
+        - navigation [ref=e24]:
+          - link "icon Calendar" [ref=e25] [cursor=pointer]:
+            - /url: /calendar
+            - img "icon" [ref=e27]
+            - generic [ref=e29]: Calendar
+        - navigation [ref=e30]:
+          - link "icon Patients" [ref=e31] [cursor=pointer]:
+            - /url: /clients
+            - img "icon" [ref=e33]
+            - generic [ref=e35]: Patients
+        - navigation [ref=e36]:
+          - link "icon Leads" [ref=e37] [cursor=pointer]:
+            - /url: /leads
+            - img "icon" [ref=e39]
+            - generic [ref=e41]: Leads
+        - navigation [ref=e42]:
+          - link "icon Inventory" [ref=e43] [cursor=pointer]:
+            - /url: /inventory
+            - img "icon" [ref=e45]
+            - generic [ref=e47]: Inventory
+        - navigation [ref=e48]:
+          - link "icon Quicksales" [ref=e49] [cursor=pointer]:
+            - /url: /quicksale
+            - img "icon" [ref=e51]
+            - generic [ref=e53]: Quicksales
+        - navigation [ref=e54]:
+          - link "icon Expenses" [ref=e55] [cursor=pointer]:
+            - /url: /expenses
+            - img "icon" [ref=e57]
+            - generic [ref=e59]: Expenses
+        - navigation [ref=e60]:
+          - link "icon Reports" [ref=e61] [cursor=pointer]:
+            - /url: /report
+            - img "icon" [ref=e63]
+            - generic [ref=e65]: Reports
+        - navigation [ref=e66]:
+          - link "icon Activities" [ref=e67] [cursor=pointer]:
+            - /url: /activities
+            - img "icon" [ref=e69]
+            - generic [ref=e71]: Activities
+        - navigation [ref=e72]:
+          - link "icon Pharmacy" [ref=e73] [cursor=pointer]:
+            - /url: /pharma
+            - img "icon" [ref=e75]
+            - generic [ref=e77]: Pharmacy
+        - navigation [ref=e78]:
+          - link "icon Products" [ref=e79] [cursor=pointer]:
+            - /url: /products
+            - img "icon" [ref=e81]
+            - generic [ref=e83]: Products
+        - navigation [ref=e84]:
+          - link "icon Chatbot" [ref=e85] [cursor=pointer]:
+            - /url: /chats
+            - img "icon" [ref=e87]
+            - generic [ref=e89]: Chatbot
+        - navigation [ref=e90]:
+          - link "icon Microsite" [ref=e91] [cursor=pointer]:
+            - /url: /profile
+            - img "icon" [ref=e93]
+            - generic [ref=e95]: Microsite
+        - navigation [ref=e96]:
+          - link "icon Events" [ref=e97] [cursor=pointer]:
+            - /url: /events
+            - img "icon" [ref=e99]
+            - generic [ref=e101]: Events
+        - navigation [ref=e102]:
+          - link "icon Chat bots" [ref=e103] [cursor=pointer]:
+            - /url: /consult
+            - img "icon" [ref=e105]
+            - generic [ref=e107]: Chat bots
+        - navigation [ref=e108]:
+          - link "icon Attendance" [ref=e109] [cursor=pointer]:
+            - /url: /attendance
+            - img "icon" [ref=e111]
+            - generic [ref=e113]: Attendance
+        - navigation [ref=e114]:
+          - link "icon Settings" [ref=e115] [cursor=pointer]:
+            - /url: /setting
+            - img "icon" [ref=e117]
+            - generic [ref=e119]: Settings
+        - navigation [ref=e120]:
+          - link "icon Feedbacks" [ref=e121] [cursor=pointer]:
+            - /url: /feedback
+            - img "icon" [ref=e123]
+            - generic [ref=e125]: Feedbacks
+        - separator [ref=e126]
+        - generic [ref=e127]:
+          - heading "Powered by" [level=6] [ref=e128]
+          - img "lyfngo" [ref=e129]
+          - img "lyfngo" [ref=e130]
+    - main [ref=e131]:
+      - generic [ref=e134]:
+        - generic [ref=e139]:
+          - combobox "Establishment Name" [ref=e140]: Consult Hospital SIT
+          - button "Open" [ref=e142] [cursor=pointer]:
+            - img [ref=e143]
+        - generic [ref=e145]:
+          - generic [ref=e147]:
+            - generic [ref=e151]:
+              - combobox "Advance" [ref=e152]: Mobile No
+              - button "Open" [ref=e154] [cursor=pointer]:
+                - img [ref=e155]
+              - group
+            - generic [ref=e162]:
+              - combobox "Exp - 9000111110" [ref=e163]
+              - button "Open" [ref=e165] [cursor=pointer]:
+                - img [ref=e166]
+              - group
+          - button "Add Patient" [ref=e168] [cursor=pointer]:
+            - img [ref=e169]
+          - button "Add Appointment" [ref=e171] [cursor=pointer]:
+            - img "No drafts found" [ref=e172]
+          - button "More options" [ref=e174] [cursor=pointer]:
+            - img [ref=e175]
+          - button "Settings" [ref=e178] [cursor=pointer]:
+            - img [ref=e179]
+          - button "Notification" [ref=e182] [cursor=pointer]:
+            - generic [ref=e183]:
+              - img [ref=e184]
+              - generic: "0"
+          - separator [ref=e186]
+          - button "Karthi Owner K" [ref=e188] [cursor=pointer]:
+            - generic [ref=e189]:
+              - paragraph [ref=e190]: Karthi
+              - paragraph [ref=e191]: Owner
+            - generic [ref=e192]: K
+      - generic [ref=e194]:
+        - generic [ref=e195]:
+          - heading "Dashboards" [level=6] [ref=e197]
+          - generic [ref=e198]:
+            - generic [ref=e199]:
+              - generic "Select range" [ref=e200]:
+                - generic [ref=e201]:
+                  - generic [ref=e203]:
+                    - textbox "dd/mm/yyyy" [ref=e204]: 19/12/2025
+                    - group
+                  - generic [ref=e205]: to
+                  - generic [ref=e207]:
+                    - textbox "dd/mm/yyyy" [ref=e208]: 19/12/2025
+                    - group
+              - button [ref=e210] [cursor=pointer]:
+                - img [ref=e211]
+            - button "Widget Settings" [ref=e213] [cursor=pointer]:
+              - img [ref=e214]
+        - generic [ref=e217]:
+          - generic [ref=e219]:
+            - heading "Analytics" [level=6] [ref=e220]:
+              - img [ref=e222]
+              - text: Analytics
+            - generic [ref=e224]:
+              - generic [ref=e225] [cursor=pointer]:
+                - generic [ref=e226]:
+                  - img [ref=e228]
+                  - paragraph [ref=e230]: Customers
+                - generic [ref=e231]:
+                  - heading "0" [level=6] [ref=e232]
+                  - generic [ref=e233]:
+                    - generic [ref=e234]:
+                      - img "increase or decrease icon"
+                    - paragraph [ref=e235]:
+                      - generic [ref=e236]: 0.00%
+                      - text: below projected
+              - generic [ref=e237] [cursor=pointer]:
+                - generic [ref=e238]:
+                  - img [ref=e240]
+                  - paragraph [ref=e242]: Appointments
+                - generic [ref=e243]:
+                  - heading "0" [level=6] [ref=e244]
+                  - generic [ref=e245]:
+                    - generic [ref=e246]:
+                      - img "increase or decrease icon"
+                    - paragraph [ref=e247]:
+                      - generic [ref=e248]: 0.00%
+                      - text: below projected
+              - generic [ref=e249]:
+                - generic [ref=e250]:
+                  - img [ref=e252]
+                  - paragraph [ref=e254]: Revenue
+                - generic [ref=e255]:
+                  - heading "₹ 0.00" [level=6] [ref=e256]
+                  - generic [ref=e257]:
+                    - generic [ref=e258]:
+                      - img "increase or decrease icon"
+                    - paragraph [ref=e259]:
+                      - generic [ref=e260]: 0.00%
+                      - text: below projected
+              - generic [ref=e261]:
+                - generic [ref=e262]:
+                  - img [ref=e264]
+                  - paragraph [ref=e266]: Growth
+                - generic [ref=e267]:
+                  - heading "0.00%" [level=6] [ref=e268]
+                  - generic [ref=e269]:
+                    - generic [ref=e270]:
+                      - img "increase or decrease icon"
+                    - paragraph [ref=e271]:
+                      - generic [ref=e272]: 0%
+                      - text: below projected
+          - generic [ref=e275]:
+            - generic [ref=e276]:
+              - heading "Total sales" [level=6] [ref=e277]:
+                - img [ref=e279]
+                - text: Total sales
+              - group "medium" [ref=e281]:
+                - button "All" [ref=e282] [cursor=pointer]: All
+                - button "Appointments" [ref=e283] [cursor=pointer]: Appointments
+                - button "Other Sales" [ref=e284] [cursor=pointer]: Other Sales
+            - img [ref=e288]:
+              - generic [ref=e290]:
+                - generic [ref=e291] [cursor=pointer]:
+                  - generic [ref=e292]:
+                    - img
+                  - generic [ref=e293]:
+                    - generic:
+                      - generic:
+                        - paragraph: Appointments
+                        - paragraph: ₹ 0.00
+                      - paragraph: 0%
+                - generic [ref=e294] [cursor=pointer]:
+                  - generic [ref=e295]:
+                    - img
+                  - generic [ref=e296]:
+                    - generic:
+                      - generic:
+                        - paragraph: Package
+                        - paragraph: ₹ 0.00
+                      - paragraph: 0%
+                - generic [ref=e297] [cursor=pointer]:
+                  - generic [ref=e298]:
+                    - img
+                  - generic [ref=e299]:
+                    - generic:
+                      - generic:
+                        - paragraph: Quick sale
+                        - paragraph: ₹ 0.00
+                      - paragraph: 0%
+                - generic [ref=e300] [cursor=pointer]:
+                  - generic [ref=e301]:
+                    - img
+                  - generic [ref=e302]:
+                    - generic:
+                      - generic:
+                        - paragraph: Lab orders
+                        - paragraph: ₹ 0.00
+                      - paragraph: 0%
+              - generic [ref=e307]:
+                - generic: Total
+                - generic: ₹ 0
+          - generic [ref=e310]:
+            - generic [ref=e311]:
+              - heading "Revenue chart" [level=6] [ref=e312]:
+                - img [ref=e314]
+                - text: Revenue chart
+              - 'heading "Total: ₹ 0.00" [level=6] [ref=e317]':
+                - text: "Total:"
+                - generic [ref=e318]: ₹ 0.00
+            - generic [ref=e320]:
+              - img [ref=e321]:
+                - generic [ref=e324]:
+                  - generic "2" [ref=e325]
+                  - generic "1.5" [ref=e326]
+                  - generic "1" [ref=e327]
+                  - generic "0.5" [ref=e328]
+                  - generic "0" [ref=e329]
+                - generic [ref=e342]:
+                  - generic "17 Dec" [ref=e343]
+                  - generic "18 Dec" [ref=e344]
+                  - generic "19 Dec" [ref=e345]
+                  - generic "20 Dec" [ref=e346]
+              - generic [ref=e347]:
+                - generic "Zoom In" [ref=e348] [cursor=pointer]:
+                  - img
+                - generic "Zoom Out" [ref=e349] [cursor=pointer]:
+                  - img
+                - generic "Selection Zoom" [ref=e350] [cursor=pointer]:
+                  - img
+                - generic "Reset Zoom" [ref=e351] [cursor=pointer]:
+                  - img
+                - generic:
+                  - generic "Download SVG"
+                  - generic "Download PNG"
+                  - generic "Download CSV"
+          - generic [ref=e354]:
+            - generic [ref=e355]:
+              - heading "Top performers at your establishment" [level=6] [ref=e356]:
+                - img [ref=e358]
+                - text: Top performers at your establishment
+              - generic [ref=e362]:
+                - combobox "All" [ref=e363] [cursor=pointer]
+                - textbox: all
+                - img
+                - group
+            - generic [ref=e365]:
+              - generic [ref=e366]:
+                - img "No appointments found"
+              - heading "Click here to add All" [level=6] [ref=e367] [cursor=pointer]
+          - generic [ref=e370]:
+            - generic [ref=e371]:
+              - heading "Package expiry" [level=6] [ref=e373]:
+                - img [ref=e375]
+                - text: Package expiry
+              - generic [ref=e377]:
+                - generic [ref=e380]:
+                  - textbox "Search Patient Name" [ref=e381]
+                  - img [ref=e383]
+                  - group
+                - generic [ref=e387]:
+                  - generic: Select status
+                  - generic [ref=e388]:
+                    - combobox "Select status" [ref=e389]
+                    - button "Open" [ref=e391] [cursor=pointer]:
+                      - img [ref=e392]
+                    - group:
+                      - generic: Select status
+                - generic [ref=e394]:
+                  - generic "Select range" [ref=e395]:
+                    - generic [ref=e396]:
+                      - generic [ref=e398]:
+                        - textbox "dd/mm/yyyy" [ref=e399]: 19/12/2025
+                        - group
+                      - generic [ref=e400]: to
+                      - generic [ref=e402]:
+                        - textbox "dd/mm/yyyy" [ref=e403]: 19/12/2025
+                        - group
+                  - button [ref=e405] [cursor=pointer]:
+                    - img [ref=e406]
+            - generic [ref=e409]:
+              - img "No membership found"
+          - generic [ref=e412]:
+            - generic [ref=e413]:
+              - heading "Diet plan expiry" [level=6] [ref=e415]:
+                - img [ref=e417]
+                - text: Diet plan expiry
+              - generic [ref=e419]:
+                - generic [ref=e422]:
+                  - textbox "Search client list" [ref=e423]
+                  - img [ref=e425]
+                  - group
+                - generic [ref=e427]:
+                  - generic "Select range" [ref=e428]:
+                    - generic [ref=e429]:
+                      - generic [ref=e431]:
+                        - textbox "dd/mm/yyyy" [ref=e432]: 19/12/2025
+                        - group
+                      - generic [ref=e433]: to
+                      - generic [ref=e435]:
+                        - textbox "dd/mm/yyyy" [ref=e436]: 19/12/2025
+                        - group
+                  - button [ref=e438] [cursor=pointer]:
+                    - img [ref=e439]
+            - generic [ref=e442]:
+              - img "No dietplan found"
+          - generic [ref=e445]:
+            - generic [ref=e446]:
+              - heading "Payment Pending Status" [level=6] [ref=e448]:
+                - img [ref=e450]
+                - text: Payment Pending Status
+              - generic [ref=e452]:
+                - group "medium" [ref=e454]:
+                  - button "Due Date" [ref=e455] [cursor=pointer]: Due Date
+                  - button "Bill Date" [ref=e456] [cursor=pointer]: Bill Date
+                - generic [ref=e460]:
+                  - combobox [ref=e461]: All
+                  - button "Open" [ref=e463] [cursor=pointer]:
+                    - img [ref=e464]
+                  - group
+                - generic [ref=e466]:
+                  - generic "Select range" [ref=e467]:
+                    - generic [ref=e468]:
+                      - generic [ref=e470]:
+                        - textbox "dd/mm/yyyy" [ref=e471]: 19/11/2025
+                        - group
+                      - generic [ref=e472]: to
+                      - generic [ref=e474]:
+                        - textbox "dd/mm/yyyy" [ref=e475]: 19/12/2025
+                        - group
+                  - button [ref=e477] [cursor=pointer]:
+                    - img [ref=e478]
+            - generic [ref=e480]:
+              - paragraph [ref=e481]: Appointments
+              - paragraph [ref=e483]: Package
+              - paragraph [ref=e485]: Quick sale
+            - generic [ref=e488]:
+              - img "No pending payments"
+            - generic [ref=e491]:
+              - paragraph [ref=e492]: "Rows per page:"
+              - generic [ref=e493]:
+                - 'combobox "Rows per page: 10" [ref=e494] [cursor=pointer]': "10"
+                - textbox: "10"
+                - img
+              - paragraph [ref=e495]: 0–0 of 0
+              - generic [ref=e496]:
+                - button "Go to previous page" [disabled]:
+                  - img
+                - button "Go to next page" [disabled]:
+                  - img
+          - generic [ref=e499]:
+            - generic [ref=e500]:
+              - heading "Birthday List" [level=6] [ref=e502]:
+                - img [ref=e504]
+                - text: Birthday List
+              - generic [ref=e506]:
+                - button "Sent to Broadcast" [disabled]
+                - generic [ref=e507]:
+                  - generic "Select range" [ref=e508]:
+                    - generic [ref=e509]:
+                      - generic [ref=e511]:
+                        - textbox "dd/mm/yyyy" [ref=e512]: 19/12/2025
+                        - group
+                      - generic [ref=e513]: to
+                      - generic [ref=e515]:
+                        - textbox "dd/mm/yyyy" [ref=e516]: 26/12/2025
+                        - group
+                  - button [ref=e518] [cursor=pointer]:
+                    - img [ref=e519]
+            - generic [ref=e522]:
+              - img "No Birthday List"
+  - img
+```

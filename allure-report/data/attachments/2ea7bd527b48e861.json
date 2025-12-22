@@ -1,0 +1,597 @@
+[
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/assets/fonts/material-design-icons/MaterialIconsOutlined.css",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/assets/fonts/meteocons/style.css",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://unpkg.com/amazon-quicksight-embedding-sdk@1.0.3/dist/quicksight-embedding-js-sdk.min.js",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://hit-pay.com/hitpay.js",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://www.gstatic.com/firebasejs/9.1.0/firebase-app-compat.js",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://www.gstatic.com/firebasejs/9.1.0/firebase-messaging-compat.js",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://connect.facebook.net/en_US/sdk.js",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/css/15.6551796b.chunk.css",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/css/main.902b343e.chunk.css",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/js/15.d3454fab.chunk.js",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/js/main.6fc1842e.chunk.js",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/assets/fonts/material-design-icons/MaterialIconsOutlined.css",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/assets/fonts/meteocons/style.css",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/css/15.6551796b.chunk.css",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/css/main.902b343e.chunk.css",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://hit-pay.com/hitpay.js",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js",
+    "status": 302
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://unpkg.com/@lottiefiles/lottie-player@2.0.12/dist/lottie-player.js",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://unpkg.com/amazon-quicksight-embedding-sdk@1.0.3/dist/quicksight-embedding-js-sdk.min.js",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://www.gstatic.com/firebasejs/9.1.0/firebase-app-compat.js",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://www.gstatic.com/firebasejs/9.1.0/firebase-messaging-compat.js",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://unpkg.com/@lottiefiles/lottie-player@2.0.12/dist/lottie-player.js",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/js/15.d3454fab.chunk.js",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/js/main.6fc1842e.chunk.js",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://connect.facebook.net/en_US/sdk.js",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/meta.json",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://ipapi.co/json/",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/media/poppins-latin-400.5b8f3ba8.woff2",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/files/communication/response/json/english",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/meta.json",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyDkbsUb4xEf0-417uOwB286KPa0mILc6ok&v=weekly&libraries=places&loading=async&callback=initMap",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/js/56.0e89a77e.chunk.js",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/LYFnGO_Revamp_LandingPage/LYFnGO_revamp_Logo.svg",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/Integration.svg",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/Dashboard_Reports.svg",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/Consult_Facility.svg",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/WhatsApp_Online.svg",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/Membership.svg",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/QuickSale.svg",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/iCalendar.svg",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2B_Flash/Icons/Mar-Business_18.png",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://freeipapi.com/api/json",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/files/communication/mobile_codes",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://freeipapi.com/api/json",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/media/poppins-latin-400.5b8f3ba8.woff2",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/media/poppins-latin-500.dc16a359.woff2",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/js/56.0e89a77e.chunk.js",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyDkbsUb4xEf0-417uOwB286KPa0mILc6ok&v=weekly&libraries=places&loading=async&callback=initMap",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/media/poppins-latin-500.dc16a359.woff2",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/media/poppins-latin-600.e49343f0.woff2",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/assets/fonts/material-design-icons/MaterialIconsOutlined-Regular.woff2",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://ipapi.co/json/",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/media/poppins-latin-600.e49343f0.woff2",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/LYFnGO_Revamp_LandingPage/LYFnGO_revamp_Logo.svg",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/assets/fonts/material-design-icons/MaterialIconsOutlined-Regular.woff2",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/Dashboard_Reports.svg",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/Integration.svg",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/Membership.svg",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/Consult_Facility.svg",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/WhatsApp_Online.svg",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2B_Flash/Icons/Mar-Business_18.png",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/files/communication/response/json/english",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/iCalendar.svg",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/Staticpages/Images/Login/QuickSale.svg",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/files/communication/mobile_codes",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://connect.facebook.net/en_US/sdk.js?hash=83203740f29ed84ddc21b577d71961aa",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://firebaseinstallations.googleapis.com/v1/projects/lyfngosit/installations",
+    "method": "POST"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/63/5d/places.js",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/63/5d/main.js",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/63/5d/places.js",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/63/5d/main.js",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://connect.facebook.net/en_US/sdk.js?hash=83203740f29ed84ddc21b577d71961aa",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://firebaseinstallations.googleapis.com/v1/projects/lyfngosit/installations",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://firebaseremoteconfig.googleapis.com/v1/projects/lyfngosit/namespaces/firebase:fetch?key=AIzaSyBA_v4xvunzf_gwlonEFd43UZOnScKVL4A",
+    "method": "POST"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/v1/signin",
+    "method": "POST"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://firebaseremoteconfig.googleapis.com/v1/projects/lyfngosit/namespaces/firebase:fetch?key=AIzaSyBA_v4xvunzf_gwlonEFd43UZOnScKVL4A",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/v1/signin",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/api/account/v1/saveActiveDevices/TNT/5fgxdml8",
+    "method": "POST"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/api/account/v1/saveActiveDevices/TNT/5fgxdml8",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/api/auth/getDynamicMenu/2znl0fwz/t1t04w39",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/api/auth/getDynamicMenu/2znl0fwz/t1t04w39",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://securegw.paytm.in/merchantpgpui/checkoutjs/merchants/SpoDXu74486188491888.js",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/add_appointment.svg",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/files/file/download/null?token=3kikHHT3adzLqpYiqOXAmNuT4wrwR5d0f3azaKLqhKFOQvvqgXw23PLH716eSLX%2BlIatrQIcXCRhGEouZ5bH9DbtY0uK%2BllhSjxm9EfppHKzudrsKdyPmt5t0G2lGMhtDhk%2F%2F%2Bo4C6IfeLpcPHYido0ka%2F%2FC8HAQEheE5309cHPHmzQHe9OA4NSmB3qgcxa9QhyOW6uZLfQ2blgUt1IWpn5%2BA0Cu%2BWqKLoxU8HHqDhY1P7yLzhYUm0azmzyVd7WVL6IeY6fViYxQe4GKZ9xT%2Fw%3D%3D%3AbnJmeU1iWTdhVE44VzNxVw%3D%3D&isThumbnail=false",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/api/auth/getDynamicMenu/2znl0fwz/t1t04w39",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/lookup/getLookup?mastLookupType=ASD",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/files/communication/dashboard/notify/fetch?tentUserUuid=2znl0fwz",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/api/tenantMaster/getTentUserByRole/t1t04w39/all",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/files/communication/lookuptype?mastLookupType=RLS&mastTentUuid=t1t04w39",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/files/communication/subscriptioncountries/fetch",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/lookup/getLookup?mastLookupType=TKY",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/api/tenantMaster/getTentUserByRole/t1t04w39/all",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/lookup/getLookup?mastLookupType=CCL",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/lookup/getLookup?mastLookupType=CTL",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/lookup/getLookup?mastLookupType=OCE",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/api/tenantMaster/getMedeAccessRole/t1t04w39",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/api/tenant/saveUserLoginTime/2znl0fwz",
+    "method": "POST"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/files/communication/users/tenantMaster/getRoles/t1t04w39/false",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/files/communication/dynamicDashboard/get/2znl0fwz",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/media/poppins-latin-700.9690ce62.woff2",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://d1cdqhtb2bf9h4.cloudfront.net/B2C/add_appointment.svg",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/media/notification.a673b70c.wav",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://securegw.paytm.in/merchantpgpui/checkoutjs/merchants/SpoDXu74486188491888.js",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://secure.paytmpayments.com/merchantpgpui/checkoutjs/SpoDXu74486188491888",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://firebaseremoteconfig.googleapis.com/v1/projects/lyfngosit/namespaces/firebase:fetch?key=AIzaSyBA_v4xvunzf_gwlonEFd43UZOnScKVL4A",
+    "method": "POST"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/media/poppins-latin-700.9690ce62.woff2",
+    "status": 200
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/media/notification.a673b70c.wav",
+    "status": 206
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/media/notification.a673b70c.wav",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/media/notification.a673b70c.wav",
+    "status": 206
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://flash.lyf.yoga/static/media/notification.a673b70c.wav",
+    "method": "GET"
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://flash.lyf.yoga/static/media/notification.a673b70c.wav",
+    "status": 206
+  },
+  {
+    "type": "RESPONSE",
+    "url": "https://secure.paytmpayments.com/merchantpgpui/checkoutjs/SpoDXu74486188491888",
+    "status": 200
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://staticpg.paytmpayments.com/checkoutjs/2449/paytm.style.css",
+    "method": "GET"
+  },
+  {
+    "type": "REQUEST",
+    "url": "https://staticpg.paytmpayments.com/checkoutjs/2449/paytm.checkout.js",
+    "method": "GET"
+  }
+]
