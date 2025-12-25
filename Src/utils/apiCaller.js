@@ -5,6 +5,7 @@ export function setupApiLogger(page) {
   page.on('request', request => {
     logs.push({
       type: 'REQUEST',
+      
       url: request.url(),
       method: request.method(),
       headers: request.headers()

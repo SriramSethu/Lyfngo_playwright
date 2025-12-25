@@ -1,0 +1,90 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - img "lyfngo" [ref=e13] [cursor=pointer]
+            - generic [ref=e14]:
+              - paragraph [ref=e15]: Sign in
+              - paragraph [ref=e16]: to access your LYFnGO account
+            - generic [ref=e18]:
+              - generic [ref=e19]:
+                - generic [ref=e20]: Email id *
+                - generic [ref=e21]:
+                  - textbox "Email id *" [ref=e22]
+                  - generic [ref=e24]: person
+                  - group:
+                    - generic: Email id *
+              - generic [ref=e25]:
+                - generic [ref=e26]: Enter Password *
+                - generic [ref=e27]:
+                  - textbox "Enter Password *" [ref=e28]
+                  - generic [ref=e30] [cursor=pointer]: visibility_off
+                  - group:
+                    - generic: Enter Password *
+              - generic [ref=e31]:
+                - generic [ref=e33] [cursor=pointer]:
+                  - generic [ref=e34]:
+                    - checkbox "Remember my email" [checked] [ref=e35]
+                    - img [ref=e36]
+                  - generic [ref=e38]: Remember my email
+                - paragraph [ref=e39] [cursor=pointer]: Forgot password?
+              - button "Submit" [ref=e41] [cursor=pointer]: Submit
+              - paragraph
+          - paragraph [ref=e43] [cursor=pointer]:
+            - text: Get
+            - generic [ref=e44]: 7-days
+            - text: free trial now
+        - generic [ref=e55]:
+          - generic [ref=e58]:
+            - img "integration" [ref=e59]
+            - generic [ref=e60]:
+              - paragraph [ref=e61]: Integration
+              - paragraph [ref=e62]: Integrate contactless transaction modes for a sound and ceaseless experience.
+          - generic [ref=e65]:
+            - img "Dashboard_Reports" [ref=e66]
+            - generic [ref=e67]:
+              - paragraph [ref=e68]: Dashboard and Reports
+              - paragraph [ref=e69]: Assisting in monitoring finances with its Simplified data analysis. View all your income and invoices in one place.
+          - generic [ref=e72]:
+            - img "Consultation_Facility" [ref=e73]
+            - generic [ref=e74]:
+              - paragraph [ref=e75]: Consultation and Facility booking
+              - paragraph [ref=e76]: Easily book appointments, Set reminders, follow-up visits, and many more. Get assistance in facilitating your facility.
+          - generic [ref=e79]:
+            - img "WhatsApp_Onlineconsult" [ref=e80]
+            - generic [ref=e81]:
+              - paragraph [ref=e82]: WhatsApp bot and Online consult
+              - paragraph [ref=e83]: Getting connected and giving personalized guidance to your patient’s query is now as easy as a few clicks.
+          - generic [ref=e86]:
+            - img "membership" [ref=e87]
+            - generic [ref=e88]:
+              - paragraph [ref=e89]: Membership
+              - paragraph [ref=e90]: Consider memberships for long-term commitments and increase customer satisfaction and retention.
+          - generic [ref=e93]:
+            - img "Quicksale" [ref=e94]
+            - generic [ref=e95]:
+              - paragraph [ref=e96]: Quick sale
+              - paragraph [ref=e97]: One-stop sales point for promoting and trading your services, membership, equipment, or instruments, and more.
+          - generic [ref=e100]:
+            - img "Icalendar" [ref=e101]
+            - generic [ref=e102]:
+              - paragraph [ref=e103]: iCalendar
+              - paragraph [ref=e104]: Multiple calendars will lead to more confusion. Start using one single iCalendar and allocate your time reasonably.
+          - generic [ref=e107]:
+            - img "integration" [ref=e108]
+            - generic [ref=e109]:
+              - paragraph [ref=e110]: Integration
+              - paragraph [ref=e111]: Integrate contactless transaction modes for a sound and ceaseless experience.
+          - generic [ref=e114]:
+            - img "Dashboard_Reports" [ref=e115]
+            - generic [ref=e116]:
+              - paragraph [ref=e117]: Dashboard and Reports
+              - paragraph [ref=e118]: Assisting in monitoring finances with its Simplified data analysis. View all your income and invoices in one place.
+      - paragraph [ref=e120]: © 2025 LYFnGO, All Rights Reserved.
+  - img
+```
